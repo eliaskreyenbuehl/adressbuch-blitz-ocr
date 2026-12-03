@@ -1,0 +1,99 @@
+{
+ "kennung": "paddle",
+ "menge": "test",
+ "gesamt": {
+  "zeilen": 2329,
+  "cer": 0.0337,
+  "cer_ohne_symbole": 0.0254,
+  "zeilen_fehlerfrei": 0.45,
+  "blitz": {
+   "soll": 389,
+   "tp": 0,
+   "fp": 0,
+   "fn": 389,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "kreis": {
+   "soll": 649,
+   "tp": 423,
+   "fp": 0,
+   "fn": 226,
+   "precision": 1.0,
+   "recall": 0.6518,
+   "f1": 0.7892
+  }
+ },
+ "nur_geprueft": {
+  "zeilen": 82,
+  "cer": 0.0996,
+  "cer_ohne_symbole": 0.082,
+  "zeilen_fehlerfrei": 0.1829,
+  "blitz": {
+   "soll": 44,
+   "tp": 0,
+   "fp": 0,
+   "fn": 44,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "kreis": {
+   "soll": 25,
+   "tp": 10,
+   "fp": 0,
+   "fn": 15,
+   "precision": 1.0,
+   "recall": 0.4,
+   "f1": 0.5714
+  }
+ },
+ "verwechsler_blitz": [
+  [
+   "(nichts)",
+   325
+  ],
+  [
+   "-",
+   42
+  ],
+  [
+   "M",
+   8
+  ],
+  [
+   "$",
+   4
+  ],
+  [
+   "¿",
+   2
+  ],
+  [
+   "3",
+   2
+  ],
+  [
+   "t",
+   1
+  ],
+  [
+   "∴",
+   1
+  ],
+  [
+   "2",
+   1
+  ],
+  [
+   ",",
+   1
+  ],
+  [
+   "i",
+   1
+  ]
+ ],
+ "modell": "basis"
+}

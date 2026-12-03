@@ -1,0 +1,15 @@
+diff --git a/ppocr/modeling/backbones/rec_lcnetv3.py b/ppocr/modeling/backbones/rec_lcnetv3.py
+index e21dd4a..47cc1b2 100644
+--- a/ppocr/modeling/backbones/rec_lcnetv3.py
++++ b/ppocr/modeling/backbones/rec_lcnetv3.py
+@@ -552,7 +552,9 @@ class PPLCNetV3(nn.Layer):
+             return out_list
+ 
+         if self.training:
+-            x = F.adaptive_avg_pool2d(x, [1, 40])
++            # Blitz-Patch 02.12.2026: wie im Auswertemodus (avg_pool [3, 2]) statt fix 40 Zeitschritte,
++            # damit lange Adressbuchzeilen (bis 62 Zeichen) in die CTC-Ausgabe passen.
++            x = F.adaptive_avg_pool2d(x, [1, x.shape[-1] // 2])
+         else:
+             x = F.avg_pool2d(x, [3, 2])
+         return x

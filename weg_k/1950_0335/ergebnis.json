@@ -1,0 +1,2041 @@
+{
+ "seite": "1950_0335",
+ "quelle": {
+  "seite": "1950_0335",
+  "zop_item": "233e4c7d-c602-47f2-8407-197d144fd514",
+  "canvas": 334,
+  "iiif": "https://zop.zb.uzh.ch/publiciiif/iiif/2/84cf7df6-40e7-49a3-85ee-ff27591a6cf2",
+  "manifest": "https://zop.zb.uzh.ch/server/iiif/233e4c7d-c602-47f2-8407-197d144fd514/manifest"
+ },
+ "spalten": [
+  [
+   44,
+   170,
+   1215,
+   3703
+  ],
+  [
+   1225,
+   170,
+   2401,
+   3711
+  ]
+ ],
+ "bloecke": [
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Elsner, Ernst (Schmand), Schuhmacher, ⑦ Asylstr. 54.",
+   "zeilen": [
+    {
+     "id": "l0000",
+     "text": "Elsner, Ernst (Schmand), Schuhmacher, ⑦ Asylstr. 54.",
+     "score": 0.9647
+    }
+   ],
+   "granite_text": "Elsner, Ernst (Schmand), Schuhmacher, ⑦ Asylstr. 54.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Hans (Dubois-Reymond), Dramaturg, ⑦ Plattenstr. 78.",
+   "zeilen": [
+    {
+     "id": "l0001",
+     "text": "⚡— Hans (Dubois-Reymond), Dramaturg, ⑦ Plattenstr. 78.",
+     "score": 0.9706
+    }
+   ],
+   "granite_text": "‡- Hans (Dubois-Reymond), Dramaturg, ⑦ Plattenstr. 78.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Pauline (Wagner), Wwe., Schneiderin, ① Predigerg. 8.",
+   "zeilen": [
+    {
+     "id": "l0002",
+     "text": "— Pauline (Wagner), Wwe., Schneiderin, ① Predigerg. 8.",
+     "score": 0.977
+    }
+   ],
+   "granite_text": "‡- Hans (Dubois-Reymond), Dramaturg, ⑦ Plattenstr. 78.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Renè E. (von Burg), Wolle u. Mercerie, ③ Badener- str. 281.",
+   "zeilen": [
+    {
+     "id": "l0003",
+     "text": "⚡— Renè E. (von Burg), Wolle u. Mercerie, ③ Badener-",
+     "score": 0.9855
+    },
+    {
+     "id": "l0004",
+     "text": "str. 281.",
+     "score": 0.9604
+    }
+   ],
+   "granite_text": "- Pauline (Wagner), Wwe., Schneiderin, ① Predigerg. 8.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡Elsohn, Alfred (Rimalower), Reisdr., ③ Erlachstr. 3.",
+   "zeilen": [
+    {
+     "id": "l0005",
+     "text": "⚡Elsohn, Alfred (Rimalower), Reisdr., ③ Erlachstr. 3.",
+     "score": 0.9799
+    }
+   ],
+   "granite_text": "‡- Renè E. (von Burg), Wolle u. Mercerie, ③ Badener-str. 281.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Anna (Stern), Wwe., ⑧ Mainaustr. 30.",
+   "zeilen": [
+    {
+     "id": "l0006",
+     "text": "— Anna (Stern), Wwe., ⑧ Mainaustr. 30.",
+     "score": 0.9765
+    }
+   ],
+   "granite_text": "Elsohn, Alfred (Rimalower), Reisdr., ③ Erlachstr. 3.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Berta (Karasek), ⑦ Dolderstr. 11.",
+   "zeilen": [
+    {
+     "id": "l0007",
+     "text": "— Berta (Karasek), ⑦ Dolderstr. 11.",
+     "score": 0.9929
+    }
+   ],
+   "granite_text": "- Anna (Stern), Wwe., ⑧ Mainaustr. 30.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Charlotte, Bürolistin, ⑦ Dolderstr. 11.",
+   "zeilen": [
+    {
+     "id": "l0008",
+     "text": "— Charlotte, Bürolistin, ⑦ Dolderstr. 11.",
+     "score": 0.9817
+    }
+   ],
+   "granite_text": "- Berta (Karasek), ⑦ Dolderstr. 11.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Henriette, Bürolistin, ⑦ Dolderstr. 11.",
+   "zeilen": [
+    {
+     "id": "l0009",
+     "text": "— Henriette, Bürolistin, ⑦ Dolderstr. 11.",
+     "score": 0.9741
+    }
+   ],
+   "granite_text": "- Charlotte, Bürolistin, ⑦ Dolderstr. 11.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Hugo V. (Korek), Kaufmann, ② Gotthardstr. 64.",
+   "zeilen": [
+    {
+     "id": "l0010",
+     "text": "⚡— Hugo V. (Korek), Kaufmann, ② Gotthardstr. 64.",
+     "score": 0.9955
+    }
+   ],
+   "granite_text": "Henriette, Bürolistin, ⑦ Dolderstr. 11.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Josef, Vertreter, ② Richard-Wagner-Str. 19.",
+   "zeilen": [
+    {
+     "id": "l0011",
+     "text": "— Josef, Vertreter, ② Richard-Wagner-Str. 19.",
+     "score": 0.9823
+    }
+   ],
+   "granite_text": "Hugo V. (Korek), Kaufmann, ② Gotthardstr. 64.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Julius (Meyer), Reisender, ② Dianastr. 3.",
+   "zeilen": [
+    {
+     "id": "l0012",
+     "text": "⚡— Julius (Meyer), Reisender, ② Dianastr. 3.",
+     "score": 0.9796
+    }
+   ],
+   "granite_text": "Josef, Vertreter, ② Richard-Wagner-Str. 19.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Max (Brinkmann), Prokurist, ⑥ Winterthurerstr. 58.",
+   "zeilen": [
+    {
+     "id": "l0013",
+     "text": "⚡— Max (Brinkmann), Prokurist, ⑥ Winterthurerstr. 58.",
+     "score": 0.9675
+    }
+   ],
+   "granite_text": "Julius (Meyer), Reisender, ② Dianastr. 3.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Salamon (Lyons), Kfm., Textilwaren, ② Tödistr. 53.",
+   "zeilen": [
+    {
+     "id": "l0014",
+     "text": "⚡— Salamon (Lyons), Kfm., Textilwaren, ② Tödistr. 53.",
+     "score": 0.9614
+    }
+   ],
+   "granite_text": "Max (Brinkmann), Prokurist, ⑥ Winterthurerstr. 58.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Walter (Bachmann), Bankangest., ② Ostbühlstr. 60.",
+   "zeilen": [
+    {
+     "id": "l0015",
+     "text": "⚡— Walter (Bachmann), Bankangest., ② Ostbühlstr. 60.",
+     "score": 0.9772
+    }
+   ],
+   "granite_text": "Salamon (Lyons), Kfm., Textilwaren, ② Tödistr. 53.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡Elson, Ida (Jakobsohn), Wwe., ② Alfred-Escher-Str. 24.",
+   "zeilen": [
+    {
+     "id": "l0016",
+     "text": "⚡Elson, Ida (Jakobsohn), Wwe., ② Alfred-Escher-Str. 24.",
+     "score": 0.9839
+    }
+   ],
+   "granite_text": "Walter (Bachmann), Bankangest., ② Ostbühlstr. 60.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡Eltegra GmbH., Hauptner-Veterinär-Instrumente, ① Zäh- ringerplatz 11, Tel. 34 36 40.",
+   "zeilen": [
+    {
+     "id": "l0017",
+     "text": "⚡Eltegra GmbH., Hauptner-Veterinär-Instrumente, ① Zäh-",
+     "score": 0.9821
+    },
+    {
+     "id": "l0018",
+     "text": "ringerplatz 11, Tel. 34 36 40.",
+     "score": 0.9761
+    }
+   ],
+   "granite_text": "Elson, Ida (Jakobsohn), Wwe., ② Alfred-Escher-Str. 24.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡Eltis S.A., Elastische u. plastische Stoffe, ⑥ Rotbuch- str. 19.",
+   "zeilen": [
+    {
+     "id": "l0019",
+     "text": "⚡Eltis S.A., Elastische u. plastische Stoffe, ⑥ Rotbuch-",
+     "score": 0.9612
+    },
+    {
+     "id": "l0020",
+     "text": "str. 19.",
+     "score": 0.9994
+    }
+   ],
+   "granite_text": "Eltegra GmbH., Hauptner-Veterinär-Instrumente, ① Zähringerplatz 11, Tel. 34 36 40.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Eltz, Alexander (Széchényi), Dr. phil., Vertreter, ① Brand- schenkestr. 28.",
+   "zeilen": [
+    {
+     "id": "l0021",
+     "text": "Eltz, Alexander (Széchényi), Dr. phil., Vertreter, ① Brand-",
+     "score": 0.9629
+    },
+    {
+     "id": "l0022",
+     "text": "schenkestr. 28.",
+     "score": 0.9605
+    }
+   ],
+   "granite_text": "Eltis S.A., Elastische u. plastische Stoffe, ⑥ Rotbuchstr. 19.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Heinrich A., Sek.-Lehrer, ⑦ Eidmattstr. 28.",
+   "zeilen": [
+    {
+     "id": "l0023",
+     "text": "— Heinrich A., Sek.-Lehrer, ⑦ Eidmattstr. 28.",
+     "score": 0.9834
+    }
+   ],
+   "granite_text": "Eltz, Alexander (Széchényi), Dr. phil., Vertreter, ① Brand-schenkestr. 28.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Elvedi, Anton A., Coiffeur, ③ Dietzingerstr. 2.",
+   "zeilen": [
+    {
+     "id": "l0024",
+     "text": "Elvedi, Anton A., Coiffeur, ③ Dietzingerstr. 2.",
+     "score": 0.9806
+    }
+   ],
+   "granite_text": "— Heinrich A., Sek.-Lehrer, ⑦ Eidmattstr. 28.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Caspar (Bargetzi), Kleiderfärber, ⑥ Hotzestr. 47.",
+   "zeilen": [
+    {
+     "id": "l0025",
+     "text": "⚡— Caspar (Bargetzi), Kleiderfärber, ⑥ Hotzestr. 47.",
+     "score": 0.9884
+    }
+   ],
+   "granite_text": "Elvedi, Anton A., Coiffeur, ③ Dietzingerstr. 2.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Josef (Schnotz), Tankwart, ③ Meinrad-Lienert-Str. 3.",
+   "zeilen": [
+    {
+     "id": "l0026",
+     "text": "— Josef (Schnotz), Tankwart, ③ Meinrad-Lienert-Str. 3.",
+     "score": 0.983
+    }
+   ],
+   "granite_text": "‡- Caspar (Bargetzi), Kleiderfärber, ⑥ Hotzestr. 47.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Maria L., kfm. Angestellte, ① Zähringerstr. 9.",
+   "zeilen": [
+    {
+     "id": "l0027",
+     "text": "— Maria L., kfm. Angestellte, ① Zähringerstr. 9.",
+     "score": 0.988
+    }
+   ],
+   "granite_text": "— Josef (Schnotz), Tankwart, ③ Meinrad-Lienert-Str. 3.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Stefan A., Buchbinder, ③ Dietzingerstr. 2.",
+   "zeilen": [
+    {
+     "id": "l0028",
+     "text": "— Stefan A., Buchbinder, ③ Dietzingerstr. 2.",
+     "score": 0.9635
+    }
+   ],
+   "granite_text": "— Maria L., kfm. Angestellte, ① Zähringerstr. 9.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡Elwa A.G., Steppdecken-Fabrik, ② Richard-Wagner-Str. 6.",
+   "zeilen": [
+    {
+     "id": "l0029",
+     "text": "⚡Elwa A.G., Steppdecken-Fabrik, ② Richard-Wagner-Str. 6.",
+     "score": 0.9835
+    }
+   ],
+   "granite_text": "— Stefan A., Buchbinder, ③ Dietzingerstr. 2.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Elwa-Elektro AG., Verwertungen von Erfindungen, ① Löwenstr. 3.",
+   "zeilen": [
+    {
+     "id": "l0030",
+     "text": "Elwa-Elektro AG., Verwertungen von Erfindungen, ①",
+     "score": 0.9654
+    },
+    {
+     "id": "l0031",
+     "text": "Löwenstr. 3.",
+     "score": 0.9502
+    }
+   ],
+   "granite_text": "Elwa A.G., Steppdecken-Fabrik, ② Richard-Wagner-Str. 6. Elwa - Elektro A.G., Verwertungen von Erfindungen, ①",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡Elwe Musikverlag Zürich, Ernst Lüthold & Co., ① Flösser- gasse 8.",
+   "zeilen": [
+    {
+     "id": "l0032",
+     "text": "⚡Elwe Musikverlag Zürich, Ernst Lüthold & Co., ① Flösser-",
+     "score": 0.9525
+    },
+    {
+     "id": "l0033",
+     "text": "gasse 8.",
+     "score": 0.9662
+    }
+   ],
+   "granite_text": "Löwenstr. 3.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Elwert, Alfred, Hotelier, ① Wühre 15.",
+   "zeilen": [
+    {
+     "id": "l0034",
+     "text": "Elwert, Alfred, Hotelier, ① Wühre 15.",
+     "score": 0.9806
+    }
+   ],
+   "granite_text": "‡Elwe Musikverlag Zürich, Ernst Lüthold & Co., ① Flössergasse 8.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Eduard (Gasteyger), Hotelier, ① Stampfenbachstr. 1.",
+   "zeilen": [
+    {
+     "id": "l0035",
+     "text": "⚡— Eduard (Gasteyger), Hotelier, ① Stampfenbachstr. 1.",
+     "score": 0.9817
+    }
+   ],
+   "granite_text": "Elwert, Alfred, Hotelier, ① Wühre 15.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— -Eggen, Söhne, Hotel, Bar- u. Café-Restaurant „ Cen- tral“, ① Stampfenbachstr. 1.",
+   "zeilen": [
+    {
+     "id": "l0036",
+     "text": "⚡— -Eggen, Söhne, Hotel, Bar- u. Café-Restaurant „ Cen-",
+     "score": 0.9681
+    },
+    {
+     "id": "l0037",
+     "text": "tral“, ① Stampfenbachstr. 1.",
+     "score": 0.9848
+    }
+   ],
+   "granite_text": "‡- Eduard (Gasteyger), Hotelier, ① Stampfenbachstr. 1.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "angehaengt"
+   ]
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡ELYVAL A.G., ⑧ Dufourstr. 49, Tel. 34 10 01.",
+   "zeilen": [
+    {
+     "id": "l0038",
+     "text": "⚡ELYVAL A.G., ⑧ Dufourstr. 49, Tel. 34 10 01.",
+     "score": 0.9845
+    }
+   ],
+   "granite_text": "ELYVAL A.G., ⑧ Dufourstr. 49, Tel. 34 10 01.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Elzi, Giovanni, Zahntechniker, ④ Müllerstr. 23.",
+   "zeilen": [
+    {
+     "id": "l0039",
+     "text": "Elzi, Giovanni, Zahntechniker, ④ Müllerstr. 23.",
+     "score": 0.9794
+    }
+   ],
+   "granite_text": "Elzi, Giovanni, Zahntechniker, ④ Müllerstr. 23.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Giuseppe A. (Birchmeier), Koch, ④ Müllerstr. 91.",
+   "zeilen": [
+    {
+     "id": "l0040",
+     "text": "— Giuseppe A. (Birchmeier), Koch, ④ Müllerstr. 91.",
+     "score": 0.9954
+    }
+   ],
+   "granite_text": "— Giuseppe A. (Birchmeier), Koch, ④ Müllerstr. 91.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡Elzingre, Leonie, feine Damenwäsche, ⑥ Schaffhauser- str. 5.",
+   "zeilen": [
+    {
+     "id": "l0041",
+     "text": "⚡Elzingre, Leonie, feine Damenwäsche, ⑥ Schaffhauser-",
+     "score": 0.9796
+    },
+    {
+     "id": "l0042",
+     "text": "str. 5.",
+     "score": 0.9862
+    }
+   ],
+   "granite_text": "Elzingre, Leonie, feine Damenwäsche, ⑥ Schaffhauser-str. 5.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "heading",
+   "text": "EMAG, Vereinigte Emaillierwerke A.G. ⑨ Altstetterstr. 118, Tel. 25 54 30.",
+   "zeilen": [
+    {
+     "id": "l0043",
+     "text": "EMAG, Vereinigte Emaillierwerke A.G.",
+     "score": 0.9926
+    },
+    {
+     "id": "l0044",
+     "text": "⑨ Altstetterstr. 118, Tel. 25 54 30.",
+     "score": 0.9831
+    }
+   ],
+   "granite_text": "EMAG, Vereinigte Emaillierwerke A.G.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "angehaengt"
+   ]
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡Emanuelli, Silvio (Dec Candid), Elektriker, ③ Zentral- str. 6.",
+   "zeilen": [
+    {
+     "id": "l0045",
+     "text": "⚡Emanuelli, Silvio (Dec Candid), Elektriker, ③ Zentral-",
+     "score": 0.984
+    },
+    {
+     "id": "l0046",
+     "text": "str. 6.",
+     "score": 0.9542
+    }
+   ],
+   "granite_text": "Emanuelli, Silvio (Dec Candid), Elektriker, ③ Zentral-str. 6.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "heading",
+   "text": "Emar Seidenstoffweberei A.G. Fabrikation u. Handel, Kleider-, Krawatten- u. Schirm- stoffe, ① Brandschenkestr. 32, Tel. 23 16 26.",
+   "zeilen": [
+    {
+     "id": "l0047",
+     "text": "Emar Seidenstoffweberei A.G.",
+     "score": 0.9992
+    },
+    {
+     "id": "l0048",
+     "text": "Fabrikation u. Handel, Kleider-, Krawatten- u. Schirm-",
+     "score": 0.9793
+    },
+    {
+     "id": "l0049",
+     "text": "stoffe, ① Brandschenkestr. 32, Tel. 23 16 26.",
+     "score": 0.9856
+    }
+   ],
+   "granite_text": "Emar Seidenstoffweberei A.G.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "angehaengt"
+   ]
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Embacher, Alfred (Krebs), Maler, ③ Sihlfeldstr. 24.",
+   "zeilen": [
+    {
+     "id": "l0050",
+     "text": "Embacher, Alfred (Krebs), Maler, ③ Sihlfeldstr. 24.",
+     "score": 0.9757
+    }
+   ],
+   "granite_text": "Embacher, Alfred (Krebs), Maler, ③ Sihlfeldstr. 24.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡EMBE Laboratorium GmbH., Chemische Produkte, ⑥ Sumatrastr. 5.",
+   "zeilen": [
+    {
+     "id": "l0051",
+     "text": "⚡EMBE Laboratorium GmbH., Chemische Produkte, ⑥",
+     "score": 0.9596
+    },
+    {
+     "id": "l0052",
+     "text": "Sumatrastr. 5.",
+     "score": 0.9723
+    }
+   ],
+   "granite_text": "EMBE Laboratorium GmbH, Chemische Produkte, ⑥ Sumatrastr. 5.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Ember, Alexandre, Dr. jur., Rechtsanwalt, ③ Gotthelf- str. 54.",
+   "zeilen": [
+    {
+     "id": "l0053",
+     "text": "Ember, Alexandre, Dr. jur., Rechtsanwalt, ③ Gotthelf-",
+     "score": 0.9828
+    },
+    {
+     "id": "l0054",
+     "text": "str. 54.",
+     "score": 0.9653
+    }
+   ],
+   "granite_text": "Ember, Alexandre, Dr. jur., Rechtsanwalt, ③ Gotthelf-str. 54.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Frieda (Schaffner), Geschäftsführerin, ① Nüscheler- str. 24.",
+   "zeilen": [
+    {
+     "id": "l0055",
+     "text": "— Frieda (Schaffner), Geschäftsführerin, ① Nüscheler-",
+     "score": 0.971
+    },
+    {
+     "id": "l0056",
+     "text": "str. 24.",
+     "score": 0.9986
+    }
+   ],
+   "granite_text": "— Frieda (Schaffner), Geschäftsführerin, ① Nüscheler-str. 24.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Maximilian, Architekt, ③ Gotthelfstr. 54.",
+   "zeilen": [
+    {
+     "id": "l0057",
+     "text": "⚡— Maximilian, Architekt, ③ Gotthelfstr. 54.",
+     "score": 0.984
+    }
+   ],
+   "granite_text": "‡- Maximilian, Architekt, ③ Gotthelfstr. 54.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡Emch, Bruno A. (Glatz), Trockenrasierapparate, ① Goethestr. 20; Privat: ⑦ Juliastr. 6.",
+   "zeilen": [
+    {
+     "id": "l0058",
+     "text": "⚡Emch, Bruno A. (Glatz), Trockenrasierapparate, ① Goethestr.",
+     "score": 0.9865
+    },
+    {
+     "id": "l0059",
+     "text": "20; Privat: ⑦ Juliastr. 6.",
+     "score": 0.9759
+    }
+   ],
+   "granite_text": "Emch, Bruno A. (Glatz), Trockenrasierapparate, ① Goethestr. 20; Privat: ⑦ Juliastr. 6.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Elsbeth, kfm. Angestellte, ⑥ Langackerstr. 59.",
+   "zeilen": [
+    {
+     "id": "l0060",
+     "text": "— Elsbeth, kfm. Angestellte, ⑥ Langackerstr. 59.",
+     "score": 0.9873
+    }
+   ],
+   "granite_text": "— Elsbeth, kfm. Angestellte, ⑥ Langackerstr. 59.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Fritz (Tschan), Architekt, ⑥ Langackerstr. 59.",
+   "zeilen": [
+    {
+     "id": "l0061",
+     "text": "⚡— Fritz (Tschan), Architekt, ⑥ Langackerstr. 59.",
+     "score": 0.9673
+    }
+   ],
+   "granite_text": "‡- Fritz (Tschan), Architekt, ⑥ Langackerstr. 59.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Fritz (Scheuner), Konditor, ⑨ Triemlistr. 112.",
+   "zeilen": [
+    {
+     "id": "l0062",
+     "text": "— Fritz (Scheuner), Konditor, ⑨ Triemlistr. 112.",
+     "score": 0.9631
+    }
+   ],
+   "granite_text": "— Fritz (Scheuner), Konditor, ⑨ Triemlistr. 112.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Hans (Schober), Metzger, ③ Rotachstr. 35.",
+   "zeilen": [
+    {
+     "id": "l0063",
+     "text": "— Hans (Schober), Metzger, ③ Rotachstr. 35.",
+     "score": 0.9793
+    }
+   ],
+   "granite_text": "— Hans (Schober), Metzger, ③ Rotachstr. 35.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Heidy E., Handstickerin, ⑥ Langackerstr. 59.",
+   "zeilen": [
+    {
+     "id": "l0064",
+     "text": "— Heidy E., Handstickerin, ⑥ Langackerstr. 59.",
+     "score": 0.9866
+    }
+   ],
+   "granite_text": "— Heidy E., Handstickerin, ⑥ Langackerstr. 59.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Ida (Iseli), Wwe., ⑥ Röslistr. 29.",
+   "zeilen": [
+    {
+     "id": "l0065",
+     "text": "⚡— Ida (Iseli), Wwe., ⑥ Röslistr. 29.",
+     "score": 0.952
+    }
+   ],
+   "granite_text": "‡- Jda (Iseli), Wwe., ⑥ Röslistr. 29.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Kurt W., kfm. Angestellter, ⑥ Langackerstr. 59.",
+   "zeilen": [
+    {
+     "id": "l0066",
+     "text": "— Kurt W., kfm. Angestellter, ⑥ Langackerstr. 59.",
+     "score": 0.9862
+    }
+   ],
+   "granite_text": "— Kurt W., kfm. Angestellter, ⑥ Langackerstr. 59.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Kurt E. (Suhner), Verwaltungsangestellter EMK., ⑪ Schulstr. 39.",
+   "zeilen": [
+    {
+     "id": "l0067",
+     "text": "⚡— Kurt E. (Suhner), Verwaltungsangestellter EMK., ⑪",
+     "score": 0.9711
+    },
+    {
+     "id": "l0068",
+     "text": "Schulstr. 39.",
+     "score": 0.975
+    }
+   ],
+   "granite_text": "‡- Kurt E. (Suhner), Verwaltungsangestellter EMK., ① Schulstr. 39.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Werner (Locher), Bäckermeister, ⑩ Hönggerstr. 42.",
+   "zeilen": [
+    {
+     "id": "l0069",
+     "text": "⚡— Werner (Locher), Bäckermeister, ⑩ Hönggerstr. 42.",
+     "score": 0.9858
+    }
+   ],
+   "granite_text": "‡- Werner (Locher), Bäckermeister, ① Hönggerstr. 42.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡Emden, Karl M., dipl. El.-Techniker, ⑧ Dufourstr. 31.",
+   "zeilen": [
+    {
+     "id": "l0070",
+     "text": "⚡Emden, Karl M., dipl. El.-Techniker, ⑧ Dufourstr. 31.",
+     "score": 0.9902
+    }
+   ],
+   "granite_text": "‡Emden, Karl M., dipl. El.-Techniker, ⑧ Dufourstr. 31.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡EMEG S.A., Handel mit Waren aller Art, ② Beethoven- str. 32.",
+   "zeilen": [
+    {
+     "id": "l0000",
+     "text": "⚡EMEG S.A., Handel mit Waren aller Art, ② Beethoven-",
+     "score": 0.9972
+    },
+    {
+     "id": "l0001",
+     "text": "str. 32.",
+     "score": 0.999
+    }
+   ],
+   "granite_text": "EMEG S.A., Handel mit Waren aller Art, ② Beethoven-str. 32.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡Emelka-Film Aktiengesellschaft, ① Löwenstr. 555.",
+   "zeilen": [
+    {
+     "id": "l0002",
+     "text": "⚡Emelka-Film Aktiengesellschaft, ① Löwenstr. 555.",
+     "score": 0.9607
+    }
+   ],
+   "granite_text": "Emelka-Film Aktiengesellschaft, ① Löwenstr. 55—57.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡Emer, Emil J. (Maier), Leitungsb.-Techn. SBB., ⑨ Eugen- Huber-Str. 42.",
+   "zeilen": [
+    {
+     "id": "l0003",
+     "text": "⚡Emer, Emil J. (Maier), Leitungsb.-Techn. SBB., ⑨ Eugen-",
+     "score": 0.9806
+    },
+    {
+     "id": "l0004",
+     "text": "Huber-Str. 42.",
+     "score": 0.998
+    }
+   ],
+   "granite_text": "Emer, Emil J. (Maier), Leitungsb.-Techn. SBB., ⑨ Eugen-Huber-Str. 42.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Emersdorfer, Lina (Früh), Wwe., ④ Sihlhallenstr. 39.",
+   "zeilen": [
+    {
+     "id": "l0005",
+     "text": "Emersdorfer, Lina (Früh), Wwe., ④ Sihlhallenstr. 39.",
+     "score": 0.9836
+    }
+   ],
+   "granite_text": "Emersdorfer, Lina (Früh), Wwe., ④ Sihlhallenstr. 39.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Emery, Adèle, Spetterin, ④ Bäckerstr. 145.",
+   "zeilen": [
+    {
+     "id": "l0006",
+     "text": "Emery, Adèle, Spetterin, ④ Bäckerstr. 145.",
+     "score": 0.9707
+    }
+   ],
+   "granite_text": "Emery, Adèle, Spetterin, ④ Bäckerstr. 145.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Emler, Albert H. (Stutz), Packer, ⑩ Zeunerstr. 22.",
+   "zeilen": [
+    {
+     "id": "l0007",
+     "text": "Emler, Albert H. (Stutz), Packer, ⑩ Zeunerstr. 22.",
+     "score": 0.9634
+    }
+   ],
+   "granite_text": "Emler, Albert H. (Stutz), Packer, ⑩ Zeunerstr. 22.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Anna, Frau, Pensionshalterin, ① Zähringerstr. 51.",
+   "zeilen": [
+    {
+     "id": "l0008",
+     "text": "⚡— Anna, Frau, Pensionshalterin, ① Zähringerstr. 51.",
+     "score": 0.9915
+    }
+   ],
+   "granite_text": "- Anna, Frau, Pensionshalterin, ① Zähringerstr. 51.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Gustav A. (Marfurt), Zimmermann, ④ Eichbühlstr. 16.",
+   "zeilen": [
+    {
+     "id": "l0009",
+     "text": "— Gustav A. (Marfurt), Zimmermann, ④ Eichbühlstr. 16.",
+     "score": 0.9884
+    }
+   ],
+   "granite_text": "— Gustav A. (Marfurt), Zimmermann, ④ Eichbühlstr. 16.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Emmel, Alfred F. (Bühler), El.-Hilfsmont., ③ Rotachstr. 25.",
+   "zeilen": [
+    {
+     "id": "l0010",
+     "text": "Emmel, Alfred F. (Bühler), El.-Hilfsmont., ③ Rotachstr. 25.",
+     "score": 0.9613
+    }
+   ],
+   "granite_text": "Emmel, Alfred F. (Bühler), El.-Hilfsmont., ③ Rotachstr. 25.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Fritz (Maier), Schreiner, ③ Kleinalbis 33.",
+   "zeilen": [
+    {
+     "id": "l0011",
+     "text": "⚡— Fritz (Maier), Schreiner, ③ Kleinalbis 33.",
+     "score": 0.987
+    }
+   ],
+   "granite_text": "- Fritz (Maier), Schreiner, ③ Kleinalbis 33.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Emmelius, Hilda E., Part., ⑥ Blümlisalpstr. 55.",
+   "zeilen": [
+    {
+     "id": "l0012",
+     "text": "Emmelius, Hilda E., Part., ⑥ Blümlisalpstr. 55.",
+     "score": 0.9795
+    }
+   ],
+   "granite_text": "Emmelius, Hilda E., Part., ⑥ Blümlisalpstr. 55.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Klara M., Part., ⑥ Blümlisalpstr. 55.",
+   "zeilen": [
+    {
+     "id": "l0013",
+     "text": "⚡— Klara M., Part., ⑥ Blümlisalpstr. 55.",
+     "score": 0.9601
+    }
+   ],
+   "granite_text": "- Klara M., Part., ⑥ Blümlisalpstr. 55.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Emmenegger, André (Buchser), Hilfsarbeiter, ⑪ Hürst- str. 75.",
+   "zeilen": [
+    {
+     "id": "l0014",
+     "text": "Emmenegger, André (Buchser), Hilfsarbeiter, ⑪ Hürst-",
+     "score": 0.9745
+    },
+    {
+     "id": "l0015",
+     "text": "str. 75.",
+     "score": 0.9997
+    }
+   ],
+   "granite_text": "Emmenegger, André (Buchser), Hilfsarbeiter, ⑪ Hürst-str. 75.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Anton (Braun), Gärtner, ⑩ Röschibachstr. 16.",
+   "zeilen": [
+    {
+     "id": "l0016",
+     "text": "— Anton (Braun), Gärtner, ⑩ Röschibachstr. 16.",
+     "score": 0.9968
+    }
+   ],
+   "granite_text": "— Anton (Braun), Gärtner, ⑩ Röschibachstr. 16.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Fridolin (Risi), Chauffeur, ⑨ Badenerstr. 553.",
+   "zeilen": [
+    {
+     "id": "l0017",
+     "text": "— Fridolin (Risi), Chauffeur, ⑨ Badenerstr. 553.",
+     "score": 0.9836
+    }
+   ],
+   "granite_text": "— Fridolin (Risi), Chauffeur, ⑨ Badenerstr. 553.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Johann J., Maler, ② Waffenplatzstr. 30.",
+   "zeilen": [
+    {
+     "id": "l0018",
+     "text": "— Johann J., Maler, ② Waffenplatzstr. 30.",
+     "score": 0.9813
+    }
+   ],
+   "granite_text": "— Johann J., Maler, ② Waffenplatzstr. 30.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Josef (Gadient), Fensterreiniger, ⑤ Josefstr. 45.",
+   "zeilen": [
+    {
+     "id": "l0019",
+     "text": "— Josef (Gadient), Fensterreiniger, ⑤ Josefstr. 45.",
+     "score": 0.9806
+    }
+   ],
+   "granite_text": "— Josef (Gadget), Fensterreiniger, ⑤ Josefstr. 45.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Josef (Snider), Malermeister, ② Waffenplatzstr. 30.",
+   "zeilen": [
+    {
+     "id": "l0020",
+     "text": "⚡— Josef (Snider), Malermeister, ② Waffenplatzstr. 30.",
+     "score": 0.9772
+    }
+   ],
+   "granite_text": "Josef (Snider), Malermeister, ② Waffenplatzstr. 30.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Josef (Studer), Maurerpolier, ④ Kanzleistr. 108.",
+   "zeilen": [
+    {
+     "id": "l0021",
+     "text": "⚡— Josef (Studer), Maurerpolier, ④ Kanzleistr. 108.",
+     "score": 0.9919
+    }
+   ],
+   "granite_text": "Josef (Studer), Maurerpolier, ④ Kanzleistr. 108.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Josef F. (Schläfli), Textilwaren, ④ Eichbühlstr. 29.",
+   "zeilen": [
+    {
+     "id": "l0022",
+     "text": "⚡— Josef F. (Schläfli), Textilwaren, ④ Eichbühlstr. 29.",
+     "score": 0.9543
+    }
+   ],
+   "granite_text": "Josef F. (Schläfli), Textilwaren, ④ Eichbühlstr. 29.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Josef (Meier), Schlosser, ⑨ Triemlistr. 82.",
+   "zeilen": [
+    {
+     "id": "l0023",
+     "text": "— Josef (Meier), Schlosser, ⑨ Triemlistr. 82.",
+     "score": 0.9725
+    }
+   ],
+   "granite_text": "— Josef (Meier), Schlosser, ⑨ Triemlistr. 82.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Josef (Vonlanten), Verzinker, ⑨ Hohlstr. 413.",
+   "zeilen": [
+    {
+     "id": "l0024",
+     "text": "— Josef (Vonlanten), Verzinker, ⑨ Hohlstr. 413.",
+     "score": 0.9851
+    }
+   ],
+   "granite_text": "— Josef (Vonlanten), Verzinker, ⑨ Hohlstr. 413.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Joseph S., Verkäufer, ⑦ Freiestr. 105.",
+   "zeilen": [
+    {
+     "id": "l0025",
+     "text": "— Joseph S., Verkäufer, ⑦ Freiestr. 105.",
+     "score": 0.967
+    }
+   ],
+   "granite_text": "— Joseph S., Verkäufer, ⑦ Freiestr. 105.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Karoline M., Ladentochter, ② Lavaterstr. 90.",
+   "zeilen": [
+    {
+     "id": "l0026",
+     "text": "— Karoline M., Ladentochter, ② Lavaterstr. 90.",
+     "score": 0.9856
+    }
+   ],
+   "granite_text": "— Karoline M., Ladentochter, ② Lavaterstr. 90.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Kurt W. (Buschor), Journalist, ② Heinrich-Federer- Str. 5.",
+   "zeilen": [
+    {
+     "id": "l0027",
+     "text": "⚡— Kurt W. (Buschor), Journalist, ② Heinrich-Federer-",
+     "score": 0.9858
+    },
+    {
+     "id": "l0028",
+     "text": "Str. 5.",
+     "score": 0.9999
+    }
+   ],
+   "granite_text": "— Kurt W. (Buschor), Journalist, ② Heinrich-Federer-Str. 5.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Magdalena (Wermelinger), ④ Eichbühlstr. 29.",
+   "zeilen": [
+    {
+     "id": "l0029",
+     "text": "— Magdalena (Wermelinger), ④ Eichbühlstr. 29.",
+     "score": 0.9635
+    }
+   ],
+   "granite_text": "— Magdalena (Wermelinger), ④ Eichbühlstr. 29.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Margaretha, Bürogehilfin SBB., ⑨ Triemlistr. 82.",
+   "zeilen": [
+    {
+     "id": "l0030",
+     "text": "— Margaretha, Bürogehilfin SBB., ⑨ Triemlistr. 82.",
+     "score": 0.9843
+    }
+   ],
+   "granite_text": "— Margaretha, Bürogehilfin SBB., ④ Triemlistr. 82.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Maria M., Ladentochter, ⑦ Hochstr. 52.",
+   "zeilen": [
+    {
+     "id": "l0031",
+     "text": "— Maria M., Ladentochter, ⑦ Hochstr. 52.",
+     "score": 0.9681
+    }
+   ],
+   "granite_text": "— Maria M., Ladentochter, ⑦ Hochstr. 52.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Maria, Zigarrengeschäft, ⑩ Röschibachstr. 77; Privat: ② Bleicherweg 54.",
+   "zeilen": [
+    {
+     "id": "l0032",
+     "text": "⚡— Maria, Zigarrengeschäft, ⑩ Röschibachstr. 77; Privat:",
+     "score": 0.9725
+    },
+    {
+     "id": "l0033",
+     "text": "② Bleicherweg 54.",
+     "score": 0.9868
+    }
+   ],
+   "granite_text": "— Maria, Zigarrengeschäft, ⑩ Röschibachstr. 77; Privat:",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "angehaengt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Riccardo (Haas), kfm. Angestellter, ② Bleicherweg 56; Ehefrau: Zigarren, ② Bleicherweg 44.",
+   "zeilen": [
+    {
+     "id": "l0034",
+     "text": "⚡— Riccardo (Haas), kfm. Angestellter, ② Bleicherweg 56;",
+     "score": 0.9829
+    },
+    {
+     "id": "l0035",
+     "text": "Ehefrau: Zigarren, ② Bleicherweg 44.",
+     "score": 0.9952
+    }
+   ],
+   "granite_text": "— Riccardo (Haas), kfm. Angestellter, ② Bleicherweg 56;",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "angehaengt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Richard, Vertreter, ⑦ Zeltweg 44.",
+   "zeilen": [
+    {
+     "id": "l0036",
+     "text": "— Richard, Vertreter, ⑦ Zeltweg 44.",
+     "score": 0.9534
+    }
+   ],
+   "granite_text": "— Richard, Vertreter, ⑦ Zeltweg 44.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Walter J., Liftkontrolleur, ⑪ Katzenseestr. 31.",
+   "zeilen": [
+    {
+     "id": "l0037",
+     "text": "⚡— Walter J., Liftkontrolleur, ⑪ Katzenseestr. 31.",
+     "score": 0.9738
+    }
+   ],
+   "granite_text": "— Walter J., Liftkontrolleur, ⑪ Katzenseestr. 31.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Emmert, Richard O. (Beck), Schreiner, ④ Hohlstr. 209.",
+   "zeilen": [
+    {
+     "id": "l0038",
+     "text": "Emmert, Richard O. (Beck), Schreiner, ④ Hohlstr. 209.",
+     "score": 0.9878
+    }
+   ],
+   "granite_text": "Emmert, Richard O. (Beck), Schreiner, ④ Hohlstr. 209.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Emmisberger, Mathilde (Horlacher), Wwe., ④ Bäcker- str. 253.",
+   "zeilen": [
+    {
+     "id": "l0039",
+     "text": "Emmisberger, Mathilde (Horlacher), Wwe., ④ Bäcker-",
+     "score": 0.9954
+    },
+    {
+     "id": "l0040",
+     "text": "str. 253.",
+     "score": 0.9839
+    }
+   ],
+   "granite_text": "Emmisberger, Mathilde (Horlacher), Wwe., ④ Bäcker-str. 253.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Louise, Glätterei, ⑤ Limmatstr. 189.",
+   "zeilen": [
+    {
+     "id": "l0041",
+     "text": "— Louise, Glätterei, ⑤ Limmatstr. 189.",
+     "score": 0.9762
+    }
+   ],
+   "granite_text": "— Louise, Glätterei, ⑤ Limmatstr. 189.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Paul, Bauschlosser SBB., ⑨ Dachslernstr. 9.",
+   "zeilen": [
+    {
+     "id": "l0042",
+     "text": "— Paul, Bauschlosser SBB., ⑨ Dachslernstr. 9.",
+     "score": 0.9712
+    }
+   ],
+   "granite_text": "— Paul, Bauschloser SBB., ⑨ Dachslernstr. 9.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Emox A.G., Rohstoffe, ② Sternenstr. 6.",
+   "zeilen": [
+    {
+     "id": "l0043",
+     "text": "Emox A.G., Rohstoffe, ② Sternenstr. 6.",
+     "score": 0.9706
+    }
+   ],
+   "granite_text": "Emox A.G., Rohstoffe, ② Sternenstr. 6.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Empeyta, Claude E., Bankangestellter, ⑧ Seehofstr. 11.",
+   "zeilen": [
+    {
+     "id": "l0044",
+     "text": "Empeyta, Claude E., Bankangestellter, ⑧ Seehofstr. 11.",
+     "score": 0.9687
+    }
+   ],
+   "granite_text": "Empeyta, Claude E., Bankangestellter, ⑧ Seehofstr. 11.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Emrich, Eugen, Vertretungen in Waren aller Art, ④ Müllerstr. 34.",
+   "zeilen": [
+    {
+     "id": "l0045",
+     "text": "Emrich, Eugen, Vertretungen in Waren aller Art, ④",
+     "score": 0.9775
+    },
+    {
+     "id": "l0046",
+     "text": "Müllerstr. 34.",
+     "score": 0.981
+    }
+   ],
+   "granite_text": "Emrich, Eugen, Vertretungen in Waren aller Art, ④ Müllerstr. 34.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Paula, Dr.med., prakt. Aerztin, ② Grütlistr. 20; Sprech- stunden: Montag, Mittwoch u. Freitag 13½—15 Uhr u. nach Vereinbarung.",
+   "zeilen": [
+    {
+     "id": "l0047",
+     "text": "⚡— Paula, Dr.med., prakt. Aerztin, ② Grütlistr. 20; Sprech-",
+     "score": 0.971
+    },
+    {
+     "id": "l0048",
+     "text": "stunden: Montag, Mittwoch u. Freitag 13½—15 Uhr",
+     "score": 0.9784
+    },
+    {
+     "id": "l0049",
+     "text": "u. nach Vereinbarung.",
+     "score": 0.9832
+    }
+   ],
+   "granite_text": "- Paula, Dr.med., prakt. Aerztin, ② Grütlistr. 20; Sprech-stunden: Montag, Mittwoch u. Freitag 13½—15 Uhr u. nach Vereinbarung.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Ems, Max (Ruedin), Einzüger EWZ., ⑪ Burriweg 51.",
+   "zeilen": [
+    {
+     "id": "l0050",
+     "text": "Ems, Max (Ruedin), Einzüger EWZ., ⑪ Burriweg 51.",
+     "score": 0.9869
+    }
+   ],
+   "granite_text": "Ems, Max (Ruedin), Einzüger EWZ, ① Burriweg 51.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Emter, Elisabeth, Gemeindeschwester, ⑨ Albisriederstr. 328.",
+   "zeilen": [
+    {
+     "id": "l0051",
+     "text": "Emter, Elisabeth, Gemeindeschwester, ⑨ Albisriederstr. 328.",
+     "score": 0.983
+    }
+   ],
+   "granite_text": "Emter, Elisabeth, Gemeindeschwester, ⑨ Albisriederstr. 328.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Enal A.G., Liegenschaften, ① Bahnhofstr. 78.",
+   "zeilen": [
+    {
+     "id": "l0052",
+     "text": "Enal A.G., Liegenschaften, ① Bahnhofstr. 78.",
+     "score": 0.9868
+    }
+   ],
+   "granite_text": "Enal A.G., Liegenschaften, ① Bahnhofstr. 78.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Enay, Edouard P. (Althaus), kfm. Ang., ⑨ Altstetterstr. 290.",
+   "zeilen": [
+    {
+     "id": "l0053",
+     "text": "Enay, Edouard P. (Althaus), kfm. Ang., ⑨ Altstetterstr. 290.",
+     "score": 0.9783
+    }
+   ],
+   "granite_text": "Enay, Edouard P. (Althaus), kfm. Ang., ⑨ Altstetterstr. 290.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡Encyslios-Verlag A.G., Konversationslexikon, ① Münster- gasse 4.",
+   "zeilen": [
+    {
+     "id": "l0054",
+     "text": "⚡Encyslios-Verlag A.G., Konversationslexikon, ① Münster-",
+     "score": 0.9782
+    },
+    {
+     "id": "l0055",
+     "text": "gasse 4.",
+     "score": 0.9621
+    }
+   ],
+   "granite_text": "- Encyslios-Verlag A.G., Konversationslexikon, ① Münster-gasse 4.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡Endé, Jean (Aeberli), Elektromonteur, ⑦ Im Schilf 4.",
+   "zeilen": [
+    {
+     "id": "l0056",
+     "text": "⚡Endé, Jean (Aeberli), Elektromonteur, ⑦ Im Schilf 4.",
+     "score": 0.9711
+    }
+   ],
+   "granite_text": "- Endé, Jean (Aeberli), Elektromonteur, ⑦ Im Schilf 4.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Ender, August (Häner), Kanzleisekretär, ③ Riedmattstr. 8.",
+   "zeilen": [
+    {
+     "id": "l0057",
+     "text": "Ender, August (Häner), Kanzleisekretär, ③ Riedmattstr. 8.",
+     "score": 0.9891
+    }
+   ],
+   "granite_text": "Ender, August (Härer), Kanzleisekretär, ③ Riedmattstr. 8.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Elisabeth, Ladentochter, ⑥ Stampfenbachstr. 55.",
+   "zeilen": [
+    {
+     "id": "l0058",
+     "text": "— Elisabeth, Ladentochter, ⑥ Stampfenbachstr. 55.",
+     "score": 0.9767
+    }
+   ],
+   "granite_text": "- Elisabeth, Ladentochter, ⑥ Stampfenbachstr. 55.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Leo (Eder), Chauffeur, ⑨ Segnesstr. 5.",
+   "zeilen": [
+    {
+     "id": "l0059",
+     "text": "— Leo (Eder), Chauffeur, ⑨ Segnesstr. 5.",
+     "score": 0.9903
+    }
+   ],
+   "granite_text": "- Leo (Eder), Chauffeur, ⑨ Segnesstr. 5.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Leopold, Hilfsarbeiter, ③ Giesshübelstr. 76.",
+   "zeilen": [
+    {
+     "id": "l0060",
+     "text": "— Leopold, Hilfsarbeiter, ③ Giesshübelstr. 76.",
+     "score": 0.972
+    }
+   ],
+   "granite_text": "- Leopold, Hilfsarbeiter, ③ Giesshübelstr. 76.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Mario (Leutenegger), Magaziner, ④ Zeughausstr. 11.",
+   "zeilen": [
+    {
+     "id": "l0061",
+     "text": "— Mario (Leutenegger), Magaziner, ④ Zeughausstr. 11.",
+     "score": 0.9925
+    }
+   ],
+   "granite_text": "- Mario (Leutenegger), Magaziner, ④ Zeughausstr. 11.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Othmar (Tschan), Einzüger, ④ Langstr. 8.",
+   "zeilen": [
+    {
+     "id": "l0062",
+     "text": "— Othmar (Tschan), Einzüger, ④ Langstr. 8.",
+     "score": 0.9827
+    }
+   ],
+   "granite_text": "- Othmar (Tschan), Einzüger, ④ Langstr. 8.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Theodor J. (Stutz), Metallpolierer, ⑪ Nansenstr. 16.",
+   "zeilen": [
+    {
+     "id": "l0063",
+     "text": "— Theodor J. (Stutz), Metallpolierer, ⑪ Nansenstr. 16.",
+     "score": 0.9952
+    }
+   ],
+   "granite_text": "- Theodor J. (Stutz), Metallpolierer, ① Nansenstr. 16.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡Enderle, Alexander (Weibel), kfm. Angest., ⑧ Zolliker- str. 190.",
+   "zeilen": [
+    {
+     "id": "l0064",
+     "text": "⚡Enderle, Alexander (Weibel), kfm. Angest., ⑧ Zolliker-",
+     "score": 0.973
+    },
+    {
+     "id": "l0065",
+     "text": "str. 190.",
+     "score": 0.999
+    }
+   ],
+   "granite_text": "- Enderle, Alexander (Weibel), kfm. Angest., ⑧ Zolliker-str. 190.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Berta, Geschäftsführerin, ④ Ankerstr. 5.",
+   "zeilen": [
+    {
+     "id": "l0066",
+     "text": "— Berta, Geschäftsführerin, ④ Ankerstr. 5.",
+     "score": 0.9797
+    }
+   ],
+   "granite_text": "- Berta, Geschäftsführerin, ④ Ankerstr. 5.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Berthold (Cherix), Automechaniker, ③ Höfliweg 20.",
+   "zeilen": [
+    {
+     "id": "l0067",
+     "text": "— Berthold (Cherix), Automechaniker, ③ Höfliweg 20.",
+     "score": 0.975
+    }
+   ],
+   "granite_text": "- Berthold (Cherix), Automechaniker, ③ Höfliweg 20.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Erika A., Verkäuferin, ⑩ Lägernstr. 4.",
+   "zeilen": [
+    {
+     "id": "l0068",
+     "text": "— Erika A., Verkäuferin, ⑩ Lägernstr. 4.",
+     "score": 0.9817
+    }
+   ],
+   "granite_text": "- Erika A., Verkäuferin, ⑩ Lägernstr. 4.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Franz, Chauffeur, ② Bleicherweg 25.",
+   "zeilen": [
+    {
+     "id": "l0069",
+     "text": "— Franz, Chauffeur, ② Bleicherweg 25.",
+     "score": 0.999
+    }
+   ],
+   "granite_text": "- Franz, Chauffeur, ② Bleicherweg 25.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Franz A. (Peter), Auto-Mechaniker, ③ Schlossgasse 3.",
+   "zeilen": [
+    {
+     "id": "l0070",
+     "text": "⚡— Franz A. (Peter), Auto-Mechaniker, ③ Schlossgasse 3.",
+     "score": 0.9845
+    }
+   ],
+   "granite_text": "- Franz A. (Peter), Auto-Mechaniker, ③ Schlossgasse 3.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Heinrich, kfm. Angestellter, ⑨ Eigenheimstr. 1.",
+   "zeilen": [
+    {
+     "id": "l0071",
+     "text": "— Heinrich, kfm. Angestellter, ⑨ Eigenheimstr. 1.",
+     "score": 0.9861
+    }
+   ],
+   "granite_text": "- Heinrich, kfm. Angestellter, ⑨ Eigenheimstr. 1.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Heinrich, Commis, ③ Eichstr. 26.",
+   "zeilen": [
+    {
+     "id": "l0072",
+     "text": "— Heinrich, Commis, ③ Eichstr. 26.",
+     "score": 0.9929
+    }
+   ],
+   "granite_text": "- Heinrich, Commis, ③ Eichstr. 26.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Helene (Schiess), Wwe., Heimarb., ⑦ Reinacherstr. 15.",
+   "zeilen": [
+    {
+     "id": "l0073",
+     "text": "⚡— Helene (Schiess), Wwe., Heimarb., ⑦ Reinacherstr. 15.",
+     "score": 0.9751
+    }
+   ],
+   "granite_text": "- Helene (Schiess), Wwe., Heimarb., ⑦ Reinacherstr. 15.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  }
+ ]
+}

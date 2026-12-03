@@ -1,0 +1,127 @@
+# 1950_0335 (Weg K: Granite-Layout, Paddle-ft1-Text)
+
+Quelle: ZOP, IIIF `https://zop.zb.uzh.ch/publiciiif/iiif/2/84cf7df6-40e7-49a3-85ee-ff27591a6cf2`
+
+116 Einträge, davon 0 markiert, 7 an der Einrückung repariert; 145 Zeilen; ⚡ 46×
+
+## Spalte 1
+
+- Elsner, Ernst (Schmand), Schuhmacher, ⑦ Asylstr. 54.
+- ⚡— Hans (Dubois-Reymond), Dramaturg, ⑦ Plattenstr. 78.
+- — Pauline (Wagner), Wwe., Schneiderin, ① Predigerg. 8.
+- ⚡— Renè E. (von Burg), Wolle u. Mercerie, ③ Badener- str. 281.
+- ⚡Elsohn, Alfred (Rimalower), Reisdr., ③ Erlachstr. 3.
+- — Anna (Stern), Wwe., ⑧ Mainaustr. 30.
+- — Berta (Karasek), ⑦ Dolderstr. 11.
+- — Charlotte, Bürolistin, ⑦ Dolderstr. 11.
+- — Henriette, Bürolistin, ⑦ Dolderstr. 11.
+- ⚡— Hugo V. (Korek), Kaufmann, ② Gotthardstr. 64.
+- — Josef, Vertreter, ② Richard-Wagner-Str. 19.
+- ⚡— Julius (Meyer), Reisender, ② Dianastr. 3.
+- ⚡— Max (Brinkmann), Prokurist, ⑥ Winterthurerstr. 58.
+- ⚡— Salamon (Lyons), Kfm., Textilwaren, ② Tödistr. 53.
+- ⚡— Walter (Bachmann), Bankangest., ② Ostbühlstr. 60.
+- ⚡Elson, Ida (Jakobsohn), Wwe., ② Alfred-Escher-Str. 24.
+- ⚡Eltegra GmbH., Hauptner-Veterinär-Instrumente, ① Zäh- ringerplatz 11, Tel. 34 36 40.
+- ⚡Eltis S.A., Elastische u. plastische Stoffe, ⑥ Rotbuch- str. 19.
+- Eltz, Alexander (Széchényi), Dr. phil., Vertreter, ① Brand- schenkestr. 28.
+- — Heinrich A., Sek.-Lehrer, ⑦ Eidmattstr. 28.
+- Elvedi, Anton A., Coiffeur, ③ Dietzingerstr. 2.
+- ⚡— Caspar (Bargetzi), Kleiderfärber, ⑥ Hotzestr. 47.
+- — Josef (Schnotz), Tankwart, ③ Meinrad-Lienert-Str. 3.
+- — Maria L., kfm. Angestellte, ① Zähringerstr. 9.
+- — Stefan A., Buchbinder, ③ Dietzingerstr. 2.
+- ⚡Elwa A.G., Steppdecken-Fabrik, ② Richard-Wagner-Str. 6.
+- Elwa-Elektro AG., Verwertungen von Erfindungen, ① Löwenstr. 3.
+- ⚡Elwe Musikverlag Zürich, Ernst Lüthold & Co., ① Flösser- gasse 8.
+- Elwert, Alfred, Hotelier, ① Wühre 15.
+- ⚡— Eduard (Gasteyger), Hotelier, ① Stampfenbachstr. 1.
+- ⚡— -Eggen, Söhne, Hotel, Bar- u. Café-Restaurant „ Cen- tral“, ① Stampfenbachstr. 1.
+- ⚡ELYVAL A.G., ⑧ Dufourstr. 49, Tel. 34 10 01.
+- Elzi, Giovanni, Zahntechniker, ④ Müllerstr. 23.
+- — Giuseppe A. (Birchmeier), Koch, ④ Müllerstr. 91.
+- ⚡Elzingre, Leonie, feine Damenwäsche, ⑥ Schaffhauser- str. 5.
+- EMAG, Vereinigte Emaillierwerke A.G. ⑨ Altstetterstr. 118, Tel. 25 54 30.
+- ⚡Emanuelli, Silvio (Dec Candid), Elektriker, ③ Zentral- str. 6.
+- Emar Seidenstoffweberei A.G. Fabrikation u. Handel, Kleider-, Krawatten- u. Schirm- stoffe, ① Brandschenkestr. 32, Tel. 23 16 26.
+- Embacher, Alfred (Krebs), Maler, ③ Sihlfeldstr. 24.
+- ⚡EMBE Laboratorium GmbH., Chemische Produkte, ⑥ Sumatrastr. 5.
+- Ember, Alexandre, Dr. jur., Rechtsanwalt, ③ Gotthelf- str. 54.
+- — Frieda (Schaffner), Geschäftsführerin, ① Nüscheler- str. 24.
+- ⚡— Maximilian, Architekt, ③ Gotthelfstr. 54.
+- ⚡Emch, Bruno A. (Glatz), Trockenrasierapparate, ① Goethestr. 20; Privat: ⑦ Juliastr. 6.
+- — Elsbeth, kfm. Angestellte, ⑥ Langackerstr. 59.
+- ⚡— Fritz (Tschan), Architekt, ⑥ Langackerstr. 59.
+- — Fritz (Scheuner), Konditor, ⑨ Triemlistr. 112.
+- — Hans (Schober), Metzger, ③ Rotachstr. 35.
+- — Heidy E., Handstickerin, ⑥ Langackerstr. 59.
+- ⚡— Ida (Iseli), Wwe., ⑥ Röslistr. 29.
+- — Kurt W., kfm. Angestellter, ⑥ Langackerstr. 59.
+- ⚡— Kurt E. (Suhner), Verwaltungsangestellter EMK., ⑪ Schulstr. 39.
+- ⚡— Werner (Locher), Bäckermeister, ⑩ Hönggerstr. 42.
+- ⚡Emden, Karl M., dipl. El.-Techniker, ⑧ Dufourstr. 31.
+
+## Spalte 2
+
+- ⚡EMEG S.A., Handel mit Waren aller Art, ② Beethoven- str. 32.
+- ⚡Emelka-Film Aktiengesellschaft, ① Löwenstr. 555.
+- ⚡Emer, Emil J. (Maier), Leitungsb.-Techn. SBB., ⑨ Eugen- Huber-Str. 42.
+- Emersdorfer, Lina (Früh), Wwe., ④ Sihlhallenstr. 39.
+- Emery, Adèle, Spetterin, ④ Bäckerstr. 145.
+- Emler, Albert H. (Stutz), Packer, ⑩ Zeunerstr. 22.
+- ⚡— Anna, Frau, Pensionshalterin, ① Zähringerstr. 51.
+- — Gustav A. (Marfurt), Zimmermann, ④ Eichbühlstr. 16.
+- Emmel, Alfred F. (Bühler), El.-Hilfsmont., ③ Rotachstr. 25.
+- ⚡— Fritz (Maier), Schreiner, ③ Kleinalbis 33.
+- Emmelius, Hilda E., Part., ⑥ Blümlisalpstr. 55.
+- ⚡— Klara M., Part., ⑥ Blümlisalpstr. 55.
+- Emmenegger, André (Buchser), Hilfsarbeiter, ⑪ Hürst- str. 75.
+- — Anton (Braun), Gärtner, ⑩ Röschibachstr. 16.
+- — Fridolin (Risi), Chauffeur, ⑨ Badenerstr. 553.
+- — Johann J., Maler, ② Waffenplatzstr. 30.
+- — Josef (Gadient), Fensterreiniger, ⑤ Josefstr. 45.
+- ⚡— Josef (Snider), Malermeister, ② Waffenplatzstr. 30.
+- ⚡— Josef (Studer), Maurerpolier, ④ Kanzleistr. 108.
+- ⚡— Josef F. (Schläfli), Textilwaren, ④ Eichbühlstr. 29.
+- — Josef (Meier), Schlosser, ⑨ Triemlistr. 82.
+- — Josef (Vonlanten), Verzinker, ⑨ Hohlstr. 413.
+- — Joseph S., Verkäufer, ⑦ Freiestr. 105.
+- — Karoline M., Ladentochter, ② Lavaterstr. 90.
+- ⚡— Kurt W. (Buschor), Journalist, ② Heinrich-Federer- Str. 5.
+- — Magdalena (Wermelinger), ④ Eichbühlstr. 29.
+- — Margaretha, Bürogehilfin SBB., ⑨ Triemlistr. 82.
+- — Maria M., Ladentochter, ⑦ Hochstr. 52.
+- ⚡— Maria, Zigarrengeschäft, ⑩ Röschibachstr. 77; Privat: ② Bleicherweg 54.
+- ⚡— Riccardo (Haas), kfm. Angestellter, ② Bleicherweg 56; Ehefrau: Zigarren, ② Bleicherweg 44.
+- — Richard, Vertreter, ⑦ Zeltweg 44.
+- ⚡— Walter J., Liftkontrolleur, ⑪ Katzenseestr. 31.
+- Emmert, Richard O. (Beck), Schreiner, ④ Hohlstr. 209.
+- Emmisberger, Mathilde (Horlacher), Wwe., ④ Bäcker- str. 253.
+- — Louise, Glätterei, ⑤ Limmatstr. 189.
+- — Paul, Bauschlosser SBB., ⑨ Dachslernstr. 9.
+- Emox A.G., Rohstoffe, ② Sternenstr. 6.
+- Empeyta, Claude E., Bankangestellter, ⑧ Seehofstr. 11.
+- Emrich, Eugen, Vertretungen in Waren aller Art, ④ Müllerstr. 34.
+- ⚡— Paula, Dr.med., prakt. Aerztin, ② Grütlistr. 20; Sprech- stunden: Montag, Mittwoch u. Freitag 13½—15 Uhr u. nach Vereinbarung.
+- Ems, Max (Ruedin), Einzüger EWZ., ⑪ Burriweg 51.
+- Emter, Elisabeth, Gemeindeschwester, ⑨ Albisriederstr. 328.
+- Enal A.G., Liegenschaften, ① Bahnhofstr. 78.
+- Enay, Edouard P. (Althaus), kfm. Ang., ⑨ Altstetterstr. 290.
+- ⚡Encyslios-Verlag A.G., Konversationslexikon, ① Münster- gasse 4.
+- ⚡Endé, Jean (Aeberli), Elektromonteur, ⑦ Im Schilf 4.
+- Ender, August (Häner), Kanzleisekretär, ③ Riedmattstr. 8.
+- — Elisabeth, Ladentochter, ⑥ Stampfenbachstr. 55.
+- — Leo (Eder), Chauffeur, ⑨ Segnesstr. 5.
+- — Leopold, Hilfsarbeiter, ③ Giesshübelstr. 76.
+- — Mario (Leutenegger), Magaziner, ④ Zeughausstr. 11.
+- — Othmar (Tschan), Einzüger, ④ Langstr. 8.
+- — Theodor J. (Stutz), Metallpolierer, ⑪ Nansenstr. 16.
+- ⚡Enderle, Alexander (Weibel), kfm. Angest., ⑧ Zolliker- str. 190.
+- — Berta, Geschäftsführerin, ④ Ankerstr. 5.
+- — Berthold (Cherix), Automechaniker, ③ Höfliweg 20.
+- — Erika A., Verkäuferin, ⑩ Lägernstr. 4.
+- — Franz, Chauffeur, ② Bleicherweg 25.
+- ⚡— Franz A. (Peter), Auto-Mechaniker, ③ Schlossgasse 3.
+- — Heinrich, kfm. Angestellter, ⑨ Eigenheimstr. 1.
+- — Heinrich, Commis, ③ Eichstr. 26.
+- ⚡— Helene (Schiess), Wwe., Heimarb., ⑦ Reinacherstr. 15.

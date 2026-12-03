@@ -1,0 +1,123 @@
+{
+ "kennung": "paddle-ftkurz",
+ "menge": "test",
+ "gesamt": {
+  "zeilen": 2329,
+  "cer": 0.0128,
+  "cer_ohne_symbole": 0.0079,
+  "zeilen_fehlerfrei": 0.6668,
+  "blitz": {
+   "soll": 389,
+   "tp": 0,
+   "fp": 0,
+   "fn": 389,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "kreis": {
+   "soll": 649,
+   "tp": 594,
+   "fp": 0,
+   "fn": 55,
+   "precision": 1.0,
+   "recall": 0.9153,
+   "f1": 0.9558
+  }
+ },
+ "nur_geprueft": {
+  "zeilen": 82,
+  "cer": 0.0306,
+  "cer_ohne_symbole": 0.0178,
+  "zeilen_fehlerfrei": 0.378,
+  "blitz": {
+   "soll": 44,
+   "tp": 0,
+   "fp": 0,
+   "fn": 44,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "kreis": {
+   "soll": 25,
+   "tp": 20,
+   "fp": 0,
+   "fn": 5,
+   "precision": 1.0,
+   "recall": 0.8,
+   "f1": 0.8889
+  }
+ },
+ "verwechsler_blitz": [
+  [
+   "(nichts)",
+   315
+  ],
+  [
+   "†",
+   18
+  ],
+  [
+   "¿",
+   18
+  ],
+  [
+   "À",
+   11
+  ],
+  [
+   "γ",
+   7
+  ],
+  [
+   "W",
+   4
+  ],
+  [
+   "η",
+   3
+  ],
+  [
+   " ",
+   2
+  ],
+  [
+   "Ý",
+   2
+  ],
+  [
+   "£",
+   1
+  ],
+  [
+   "t",
+   1
+  ],
+  [
+   "*",
+   1
+  ],
+  [
+   "φ",
+   1
+  ],
+  [
+   "Đ",
+   1
+  ],
+  [
+   "Ä",
+   1
+  ],
+  [
+   "İ",
+   1
+  ],
+  [
+   "Ö",
+   1
+  ]
+ ],
+ "modell": "ft-kurz"
+}

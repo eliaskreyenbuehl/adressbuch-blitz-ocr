@@ -1,0 +1,1908 @@
+{
+ "seite": "1912_0280",
+ "quelle": {
+  "seite": "1912_0280",
+  "zop_item": "dedc1423-689e-4594-81b7-e2f79231beca",
+  "canvas": 279,
+  "iiif": "https://zop.zb.uzh.ch/publiciiif/iiif/2/994f39cc-e357-4a57-81ba-ebc53bcef837",
+  "manifest": "https://zop.zb.uzh.ch/server/iiif/dedc1423-689e-4594-81b7-e2f79231beca/manifest"
+ },
+ "spalten": [
+  [
+   198,
+   123,
+   1230,
+   3423
+  ],
+  [
+   1231,
+   123,
+   2263,
+   3423
+  ]
+ ],
+ "bloecke": [
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Jenni, Fridol., Kaufmann, I Auf der Mauer 21.",
+   "zeilen": [
+    {
+     "id": "l0000",
+     "text": "Jenni, Fridol., Kaufmann, I Auf der Mauer 21.",
+     "score": 0.9809
+    }
+   ],
+   "granite_text": "Jenni, Fridol., Kaufmann, I Auf der Mauer 21.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Fridolin, Postcommis, I Waisenhausgasse 10.",
+   "zeilen": [
+    {
+     "id": "l0001",
+     "text": "— Fridolin, Postcommis, I Waisenhausgasse 10.",
+     "score": 0.9987
+    }
+   ],
+   "granite_text": "— Fridolin, Postcommis, I Waisenhausgasse 10.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Fridolin, Stadtpolizist, II Waffenplatzstrasse 17.",
+   "zeilen": [
+    {
+     "id": "l0002",
+     "text": "— Fridolin, Stadtpolizist, II Waffenplatzstrasse 17.",
+     "score": 0.9826
+    }
+   ],
+   "granite_text": "— Fridolin, Stadtpolizist, II Waffenplatzstrasse 17.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Fridol., Telegraphist, V Höschgasse 38.",
+   "zeilen": [
+    {
+     "id": "l0003",
+     "text": "— Fridol., Telegraphist, V Höschgasse 38.",
+     "score": 0.9547
+    }
+   ],
+   "granite_text": "— Fridol., Telegraphist, V Höschgasse 38.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Friedr., Fahrknecht, III Brauerstrasse 51.",
+   "zeilen": [
+    {
+     "id": "l0004",
+     "text": "— Friedr., Fahrknecht, III Brauerstrasse 51.",
+     "score": 0.9599
+    }
+   ],
+   "granite_text": "— Friedr., Fahrknecht, III Brauerstrasse 51.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Heinr. Arn., Zeichner, III Badenerstrasse 342.",
+   "zeilen": [
+    {
+     "id": "l0005",
+     "text": "— Heinr. Arn., Zeichner, III Badenerstrasse 342.",
+     "score": 0.9786
+    }
+   ],
+   "granite_text": "— Heinr. Arn., Zeichner, III Badenerstrasse 342.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Heinr. Ferd., Commis, III Badenerstrasse 342.",
+   "zeilen": [
+    {
+     "id": "l0006",
+     "text": "— Heinr. Ferd., Commis, III Badenerstrasse 342.",
+     "score": 0.9907
+    }
+   ],
+   "granite_text": "— Heinr. Ferd., Commis, III Badenerstrasse 342.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Ida, geb. Jenni, Part., V Klausstrasse 45.",
+   "zeilen": [
+    {
+     "id": "l0007",
+     "text": "— Ida, geb. Jenni, Part., V Klausstrasse 45.",
+     "score": 0.9741
+    }
+   ],
+   "granite_text": "— Ida, geb. Jenni, Part., V Klausstrasse 45.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Ida, geb. Stapfer, Part., V Voltastrasse 26.",
+   "zeilen": [
+    {
+     "id": "l0008",
+     "text": "⚡— Ida, geb. Stapfer, Part., V Voltastrasse 26.",
+     "score": 0.998
+    }
+   ],
+   "granite_text": "§— Ida, geb. Stapfer, Part., V Voltastrasse 26.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Jak., Heizer S.B.B., III Feldstrasse 59.",
+   "zeilen": [
+    {
+     "id": "l0009",
+     "text": "— Jak., Heizer S.B.B., III Feldstrasse 59.",
+     "score": 0.9754
+    }
+   ],
+   "granite_text": "— Jak., Heizer S.B.B., III Feldstrasse 59.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Jean Henri, Kondukteur, III Zwinglistrasse 27.",
+   "zeilen": [
+    {
+     "id": "l0010",
+     "text": "— Jean Henri, Kondukteur, III Zwinglistrasse 27.",
+     "score": 0.9588
+    }
+   ],
+   "granite_text": "— Jean Henri, Kondukteur, III Zwinglistrasse 27.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Jean S., Commis, III Zeughausstrasse 43.",
+   "zeilen": [
+    {
+     "id": "l0011",
+     "text": "— Jean S., Commis, III Zeughausstrasse 43.",
+     "score": 0.9813
+    }
+   ],
+   "granite_text": "— Jean S., Commis, III Zeughausstrasse 43.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Jos., Handlanger S.B.B., III Josefstrasse 16 a.",
+   "zeilen": [
+    {
+     "id": "l0012",
+     "text": "— Jos., Handlanger S.B.B., III Josefstrasse 16 a.",
+     "score": 0.9861
+    }
+   ],
+   "granite_text": "— Jos., Handlanger S.B.B., III Josefstrasse 16 a.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Jost, Lehrer an der Gewerbeschule, I Gessner- allee 48.",
+   "zeilen": [
+    {
+     "id": "l0013",
+     "text": "— Jost, Lehrer an der Gewerbeschule, I Gessner-",
+     "score": 0.9818
+    },
+    {
+     "id": "l0014",
+     "text": "allee 48.",
+     "score": 0.9963
+    }
+   ],
+   "granite_text": "— Jost, Lehrer an der Gewerbeschule, I Gessnerallee 48.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Karl, Musiker, I Gessnerallee 48.",
+   "zeilen": [
+    {
+     "id": "l0015",
+     "text": "— Karl, Musiker, I Gessnerallee 48.",
+     "score": 0.985
+    }
+   ],
+   "granite_text": "— Karl, Musiker, I Gessnerallee 48.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Leonhard, Konditor, I Rennweg 16.",
+   "zeilen": [
+    {
+     "id": "l0016",
+     "text": "— Leonhard, Konditor, I Rennweg 16.",
+     "score": 0.9886
+    }
+   ],
+   "granite_text": "— Leonhard, Konditor, I Rennweg 16.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— M. Magd., geb. Klein, Weissnäherin, III Zweier- strasse 25.",
+   "zeilen": [
+    {
+     "id": "l0017",
+     "text": "— M. Magd., geb. Klein, Weissnäherin, III Zweier-",
+     "score": 0.9731
+    },
+    {
+     "id": "l0018",
+     "text": "strasse 25.",
+     "score": 0.9997
+    }
+   ],
+   "granite_text": "— M. Magd., geb. Klein, Weissnäherin, III Zweierstrasse 25.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Marg., gesch. Grauf, Hebamme, V Seefeldstr. 46.",
+   "zeilen": [
+    {
+     "id": "l0019",
+     "text": "⚡— Marg., gesch. Grauf, Hebamme, V Seefeldstr. 46.",
+     "score": 0.983
+    }
+   ],
+   "granite_text": "§— Marg., gesc. Grauf, Hebamme, V Seefeldstr. 46.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Pauline, geb.Rüde, Gemüsehändlerin, III Kochg. 22.",
+   "zeilen": [
+    {
+     "id": "l0020",
+     "text": "— Pauline, geb.Rüde, Gemüsehändlerin, III Kochg. 22.",
+     "score": 0.9875
+    }
+   ],
+   "granite_text": "— Pauline, geb. Rüde, Gemüsehändlerin, III Kochg.22.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Rudolf, Kaufmann, V Dolderstrasse 25.",
+   "zeilen": [
+    {
+     "id": "l0021",
+     "text": "— Rudolf, Kaufmann, V Dolderstrasse 25.",
+     "score": 0.9895
+    }
+   ],
+   "granite_text": "— Rudolf, Kaufmann, V Dolderstrasse 25.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Rudolf Jak., Commis, V Feldeggstrasse 35.",
+   "zeilen": [
+    {
+     "id": "l0022",
+     "text": "— Rudolf Jak., Commis, V Feldeggstrasse 35.",
+     "score": 0.989
+    }
+   ],
+   "granite_text": "— Rudolf Jak., Commis, V Feldegstrasse 35.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Aeberli, Jak., Lokomotivführer, III Feldstr. 39.",
+   "zeilen": [
+    {
+     "id": "l0023",
+     "text": "— -Aeberli, Jak., Lokomotivführer, III Feldstr. 39.",
+     "score": 0.9932
+    }
+   ],
+   "granite_text": "— Aeberli, Jak., Lokomotivführer, III Feldstr. 39.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— -Biedermann, Adolf, Thee u. Vegetabilien-Import u. Export, Gewürze, I Selnaustrasse 44 u. 46.",
+   "zeilen": [
+    {
+     "id": "l0024",
+     "text": "⚡— -Biedermann, Adolf, Thee u. Vegetabilien-Import",
+     "score": 0.9913
+    },
+    {
+     "id": "l0025",
+     "text": "u. Export, Gewürze, I Selnaustrasse 44 u. 46.",
+     "score": 0.9967
+    }
+   ],
+   "granite_text": "§— Biedermann, Adolf, Thee u. Vegetabilien-Import u. Export, Gewürze, I Selnaustrasse 44 u. 46.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Binder, Rud., Spezerei- und Kolonialwaren, III Langstrasse 215, Wohnung: V Bergstrasse 161.",
+   "zeilen": [
+    {
+     "id": "l0026",
+     "text": "— -Binder, Rud., Spezerei- und Kolonialwaren, III",
+     "score": 0.9882
+    },
+    {
+     "id": "l0027",
+     "text": "Langstrasse 215, Wohnung: V Bergstrasse 161.",
+     "score": 0.9687
+    }
+   ],
+   "granite_text": "— Binder, Rud., Spezerei- und Kolonialwaren, III Langstrasse 215, Wohnung: V Bergstrasse 161.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Dinner, Friedr, Kaufmann, II Stockerstrasse 8.",
+   "zeilen": [
+    {
+     "id": "l0028",
+     "text": "— -Dinner, Friedr, Kaufmann, II Stockerstrasse 8.",
+     "score": 0.9682
+    }
+   ],
+   "granite_text": "— Dinner, Friedr, Kaufmann, II Stockerstrasse 8.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Hafner, Georg, Maurerpolier, IV Bolleystrasse 18.",
+   "zeilen": [
+    {
+     "id": "l0029",
+     "text": "— -Hafner, Georg, Maurerpolier, IV Bolleystrasse 18.",
+     "score": 0.9876
+    }
+   ],
+   "granite_text": "— Hafner, Georg, Maurerpolier, IV Bolleystrasse 18.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Hobi, Friedr., Architekt. IV Röthelstrasse 37.",
+   "zeilen": [
+    {
+     "id": "l0030",
+     "text": "— -Hobi, Friedr., Architekt. IV Röthelstrasse 37.",
+     "score": 0.9947
+    }
+   ],
+   "granite_text": "— Hobi, Friedr., Architekt, IV Röthelstrasse 37.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Lanz, Joh., Ingenieur, V Höschgasse 80.",
+   "zeilen": [
+    {
+     "id": "l0031",
+     "text": "— -Lanz, Joh., Ingenieur, V Höschgasse 80.",
+     "score": 0.9744
+    }
+   ],
+   "granite_text": "— Lanz, Joh., Ingenieur, V Höschgasse 80.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Müller, Christian, Zimmermann, III Roland- strasse 22.",
+   "zeilen": [
+    {
+     "id": "l0032",
+     "text": "— -Müller, Christian, Zimmermann, III Roland-",
+     "score": 0.9867
+    },
+    {
+     "id": "l0033",
+     "text": "strasse 22.",
+     "score": 0.9976
+    }
+   ],
+   "granite_text": "— Müller, Christian, Zimmermann, III Rolandstrasse 22.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Schmidt, Felix Rud., Kellner, V Neptunstr. 80.",
+   "zeilen": [
+    {
+     "id": "l0034",
+     "text": "— -Schmidt, Felix Rud., Kellner, V Neptunstr. 80.",
+     "score": 0.9843
+    }
+   ],
+   "granite_text": "— Schmidt, Felix Bud., Kellner, V Neptunstr. 80.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Schwarzentrub, Joh., Schreiner, III Gamper- strasse 11.",
+   "zeilen": [
+    {
+     "id": "l0035",
+     "text": "— -Schwarzentrub, Joh., Schreiner, III Gamper-",
+     "score": 0.9891
+    },
+    {
+     "id": "l0036",
+     "text": "strasse 11.",
+     "score": 0.9995
+    }
+   ],
+   "granite_text": "— Schwarzentrub, Joh., Schreiner, III Gamperstrasse 11.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Sigg, Fr., Schreinerei, V Hofstrasse 38.",
+   "zeilen": [
+    {
+     "id": "l0037",
+     "text": "— -Sigg, Fr., Schreinerei, V Hofstrasse 38.",
+     "score": 0.9802
+    }
+   ],
+   "granite_text": "— Sigg, Fr., Schreinerei, V Hofstrasse 38.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Wernli, Daniel, Part., I Oberdorfstrasse 32.",
+   "zeilen": [
+    {
+     "id": "l0038",
+     "text": "— -Wernli, Daniel, Part., I Oberdorfstrasse 32.",
+     "score": 0.9765
+    }
+   ],
+   "granite_text": "— Wernli, Daniel, Part., I Oberdorfstrasse 32.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Widmer, Wwe., Part., V Kreuzplatz 2.",
+   "zeilen": [
+    {
+     "id": "l0039",
+     "text": "— -Widmer, Wwe., Part., V Kreuzplatz 2.",
+     "score": 0.97
+    }
+   ],
+   "granite_text": "— Widmer, Wwe., Part., V Kreuzplatz 2.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— & Co., Seidenstoffabr., I Bärengasse 13.",
+   "zeilen": [
+    {
+     "id": "l0040",
+     "text": "⚡— & Co., Seidenstoffabr., I Bärengasse 13.",
+     "score": 0.9675
+    }
+   ],
+   "granite_text": "§— & Co., Seidenstoffabr., I Bärengasse 13.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Jensen, Hermann, Uhren, Gold- und Silberwaren, II Bleicherweg 39.",
+   "zeilen": [
+    {
+     "id": "l0041",
+     "text": "Jensen, Hermann, Uhren, Gold- und Silberwaren, II",
+     "score": 0.9937
+    },
+    {
+     "id": "l0042",
+     "text": "Bleicherweg 39.",
+     "score": 0.9994
+    }
+   ],
+   "granite_text": "Jensen, Hermann, Uhren, Gold- und Silberwaren, II Bleicherweg 39.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Jul., Atelier für Herrenschneiderei, I Bahnhof- strasse 19.",
+   "zeilen": [
+    {
+     "id": "l0043",
+     "text": "— Jul., Atelier für Herrenschneiderei, I Bahnhof-",
+     "score": 0.9787
+    },
+    {
+     "id": "l0044",
+     "text": "strasse 19.",
+     "score": 0.973
+    }
+   ],
+   "granite_text": "— Jul., Atelier für Herrenschneiderei, I Bahnhofstrasse 19.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Karl, Schreiner, III Birmensdorferstrasse 262.",
+   "zeilen": [
+    {
+     "id": "l0045",
+     "text": "— Karl, Schreiner, III Birmensdorferstrasse 262.",
+     "score": 0.9539
+    }
+   ],
+   "granite_text": "— Karl, Schreiner, III Birmensdorferstrasse 262.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Thomas Peter, Malermeister, I Neumarkt 3.",
+   "zeilen": [
+    {
+     "id": "l0046",
+     "text": "— Thomas Peter, Malermeister, I Neumarkt 3.",
+     "score": 0.9871
+    }
+   ],
+   "granite_text": "— Thomas Peter, Malermeister, I Neumarkt 3.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— -Schwarz, Niels Julius, Schneidermeister, I Tiefen- höfe 12.",
+   "zeilen": [
+    {
+     "id": "l0047",
+     "text": "⚡— -Schwarz, Niels Julius, Schneidermeister, I Tiefen-",
+     "score": 0.9854
+    },
+    {
+     "id": "l0048",
+     "text": "höfe 12.",
+     "score": 0.9998
+    }
+   ],
+   "granite_text": "§— Schwarz, Niels Julius, Schneidermeister, I Tiefenhöfe 12.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Thoma, Hans J., Mlaer, I Phönixweg 4.",
+   "zeilen": [
+    {
+     "id": "l0049",
+     "text": "— -Thoma, Hans J., Mlaer, I Phönixweg 4.",
+     "score": 0.9515
+    }
+   ],
+   "granite_text": "— Thoma, Hans J., Mlaer, I Phönixweg 4.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Jenter, Wilh., Bäckerei und Conditorei, III Bertha- strasse 15.",
+   "zeilen": [
+    {
+     "id": "l0050",
+     "text": "Jenter, Wilh., Bäckerei und Conditorei, III Bertha-",
+     "score": 0.9756
+    },
+    {
+     "id": "l0051",
+     "text": "strasse 15.",
+     "score": 0.9983
+    }
+   ],
+   "granite_text": "Jenter, Wilh., Bäckerei und Conditorei, III Berthastrasse 15.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Jentschmann, Beris, Schneider, III Zurlindenstr. 108.",
+   "zeilen": [
+    {
+     "id": "l0052",
+     "text": "Jentschmann, Beris, Schneider, III Zurlindenstr. 108.",
+     "score": 0.9931
+    }
+   ],
+   "granite_text": "Jentschmann, Beris, Schneider, III Zurlindenstr. 108.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Jentschmen-Israelowitz, Josek, Handelsmann, III Engelstrasse 62.",
+   "zeilen": [
+    {
+     "id": "l0053",
+     "text": "Jentschmen-Israelowitz, Josek, Handelsmann, III",
+     "score": 0.9599
+    },
+    {
+     "id": "l0054",
+     "text": "Engelstrasse 62.",
+     "score": 0.9616
+    }
+   ],
+   "granite_text": "Jentschmen-Israelowitz, Josek, Handelsmann, III Engelstrasse 62.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Jenzer-Staub, Alb., Hülfsmonteur, IV Culmannstr. 100.",
+   "zeilen": [
+    {
+     "id": "l0055",
+     "text": "Jenzer-Staub, Alb., Hülfsmonteur, IV Culmannstr. 100.",
+     "score": 0.9767
+    }
+   ],
+   "granite_text": "Jenzer-Staub, All., Hülfsmonteur, IV Culmannstr. 100.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Jequier, Louis, Kaufmann, II Gotthardstrasse 56.",
+   "zeilen": [
+    {
+     "id": "l0056",
+     "text": "Jequier, Louis, Kaufmann, II Gotthardstrasse 56.",
+     "score": 0.9647
+    }
+   ],
+   "granite_text": "Jequier, Louis, Kaufmann, II Gotthardstrasse 56.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Jerg, Kasp., Schustermeister, III Zwinglistrasse 39.",
+   "zeilen": [
+    {
+     "id": "l0057",
+     "text": "Jerg, Kasp., Schustermeister, III Zwinglistrasse 39.",
+     "score": 0.9868
+    }
+   ],
+   "granite_text": "Jerg, Kasp., Schustermeister. III Zwinglistrasse 39.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Weber, Herm., Maurer, III Dubsstrasse 31.",
+   "zeilen": [
+    {
+     "id": "l0058",
+     "text": "— -Weber, Herm., Maurer, III Dubsstrasse 31.",
+     "score": 0.977
+    }
+   ],
+   "granite_text": "— -Weber, Herm., Maurer, III Dubsstrasse 31.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Jeriche-Brunner, Otto, Spezereigeschäft, V Gemeinde- strasse 48.",
+   "zeilen": [
+    {
+     "id": "l0059",
+     "text": "Jeriche-Brunner, Otto, Spezereigeschäft, V Gemeinde-",
+     "score": 0.9885
+    },
+    {
+     "id": "l0060",
+     "text": "strasse 48.",
+     "score": 0.9994
+    }
+   ],
+   "granite_text": "Jeriche-Brunner, Otto, Spezereigeschäft, V Gemeindestrasse 48.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Jericke, Otto Gust. Wilh., Tischler, V Hofstrasse 25.",
+   "zeilen": [
+    {
+     "id": "l0061",
+     "text": "Jericke, Otto Gust. Wilh., Tischler, V Hofstrasse 25.",
+     "score": 0.9715
+    }
+   ],
+   "granite_text": "Jericke, Otto Gust. Wilh., Tischler, V Hofstrasse 25.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— -Roth, A. R. Herm., Goldschmied, IV Zeuner- strasse 9.",
+   "zeilen": [
+    {
+     "id": "l0062",
+     "text": "— -Roth, A. R. Herm., Goldschmied, IV Zeuner-",
+     "score": 0.9835
+    },
+    {
+     "id": "l0063",
+     "text": "strasse 9.",
+     "score": 0.9989
+    }
+   ],
+   "granite_text": "— -Roth, A. R. Herm., Goldschmied, IV Zeunerstrasse 9.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Jermann, Alois, Wirt, V Horneggstrasse 5.",
+   "zeilen": [
+    {
+     "id": "l0064",
+     "text": "Jermann, Alois, Wirt, V Horneggstrasse 5.",
+     "score": 0.9855
+    }
+   ],
+   "granite_text": "Jermann, Alois, Wirt, V Horneggstrasse 5.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Elisab., geb. Wittwer, Wwe., Handelsfrau, III Sihlhallenstrasse 22.",
+   "zeilen": [
+    {
+     "id": "l0065",
+     "text": "— Elisab., geb. Wittwer, Wwe., Handelsfrau, III",
+     "score": 0.9887
+    },
+    {
+     "id": "l0066",
+     "text": "Sihlhallenstrasse 22.",
+     "score": 0.9994
+    }
+   ],
+   "granite_text": "— Elisab., geb. Wittwer, Wwe., Handelsfrau, III Sihlhallenstrasse 22.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "— Franz Jos., Gärtner, IV Wasserwerkstrasse 16.",
+   "zeilen": [
+    {
+     "id": "l0067",
+     "text": "— Franz Jos., Gärtner, IV Wasserwerkstrasse 16.",
+     "score": 0.974
+    }
+   ],
+   "granite_text": "— Franz Jos., Gärtner, IV Wasserwerkstrasse 16.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "Jerovsek-Schmidt, Jos., Seiler, I Schlüsselgasse 20.",
+   "zeilen": [
+    {
+     "id": "l0068",
+     "text": "Jerovsek-Schmidt, Jos., Seiler, I Schlüsselgasse 20.",
+     "score": 0.9641
+    }
+   ],
+   "granite_text": "Jerovsek-Schmidt, Jos., Seiler, I Schlüsselgasse 20.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Jersak, Carl, Commis, III Malzstrasse 5.",
+   "zeilen": [
+    {
+     "id": "l0000",
+     "text": "Jersak, Carl, Commis, III Malzstrasse 5.",
+     "score": 0.9818
+    }
+   ],
+   "granite_text": "Jersak, Carl, Commis, III Malzstrasse 5.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡Jetter, Karl, Bäckermeister, I Leonhardstrasse 6.",
+   "zeilen": [
+    {
+     "id": "l0001",
+     "text": "⚡Jetter, Karl, Bäckermeister, I Leonhardstrasse 6.",
+     "score": 0.9804
+    }
+   ],
+   "granite_text": "§Letter, Karl, Bäckermeister, I Leonhardstrasse 6.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— -Frech, Chr. Emil, III Zweierstrasse 129.",
+   "zeilen": [
+    {
+     "id": "l0002",
+     "text": "— -Frech, Chr. Emil, III Zweierstrasse 129.",
+     "score": 0.977
+    }
+   ],
+   "granite_text": "— -Frech, Chr. Emil, III Zweierstrasse 129.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— -Perret-Jeanneret, Louis Jean, Inventarkontroll. am Polytechnikum, IV Rigistrasse 8.",
+   "zeilen": [
+    {
+     "id": "l0003",
+     "text": "— -Perret-Jeanneret, Louis Jean, Inventarkontroll.",
+     "score": 0.9845
+    },
+    {
+     "id": "l0004",
+     "text": "am Polytechnikum, IV Rigistrasse 8.",
+     "score": 0.9541
+    }
+   ],
+   "granite_text": "— - Perret-Jeanneret, Louis Jean, Inventarkontroll. am Polytechnikum, IV Rigistrasse 8.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Jetzer, Adelb., Bierdepothalter und Wirt, III Diener- strasse 9.",
+   "zeilen": [
+    {
+     "id": "l0005",
+     "text": "Jetzer, Adelb., Bierdepothalter und Wirt, III Diener-",
+     "score": 0.9793
+    },
+    {
+     "id": "l0006",
+     "text": "strasse 9.",
+     "score": 0.9999
+    }
+   ],
+   "granite_text": "Jetzer, Adelb., Bierdepothalter und Wirt, III Dienerstrasse 9.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Anna, Part., II Waffenplatzstrasse 70.",
+   "zeilen": [
+    {
+     "id": "l0007",
+     "text": "— Anna, Part., II Waffenplatzstrasse 70.",
+     "score": 0.9691
+    }
+   ],
+   "granite_text": "— Anna, Part., II Waffenplatzstrasse 70.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Anna Karol., Part., III Morgartenstrasse 26.",
+   "zeilen": [
+    {
+     "id": "l0008",
+     "text": "— Anna Karol., Part., III Morgartenstrasse 26.",
+     "score": 0.9684
+    }
+   ],
+   "granite_text": "— Anna Karol., Part., III Morgartenstrasse 26.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Gottl., Gärtner, II Mutschellenstrasse 4.",
+   "zeilen": [
+    {
+     "id": "l0009",
+     "text": "— Gottl., Gärtner, II Mutschellenstrasse 4.",
+     "score": 0.9723
+    }
+   ],
+   "granite_text": "— Gottl., Gärtner, II Mutschellenstrasse 4.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Joh., Gipsermeister, III Fabrikstrasse 12.",
+   "zeilen": [
+    {
+     "id": "l0010",
+     "text": "— Joh., Gipsermeister, III Fabrikstrasse 12.",
+     "score": 0.9685
+    }
+   ],
+   "granite_text": "— Joh., Gipsermeister, III Fabrikstrasse 12.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Xav., Schuhmacher, I Leuengasse 4.",
+   "zeilen": [
+    {
+     "id": "l0011",
+     "text": "— Xav., Schuhmacher, I Leuengasse 4.",
+     "score": 0.9914
+    }
+   ],
+   "granite_text": "— Xav. Schuhmacher, I Leuengasse 4.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— -Müller, Hyronimus, Magaziner, V Wildbach- strasse 55.",
+   "zeilen": [
+    {
+     "id": "l0012",
+     "text": "— -Müller, Hyronimus, Magaziner, V Wildbach-",
+     "score": 0.9895
+    },
+    {
+     "id": "l0013",
+     "text": "strasse 55.",
+     "score": 0.9997
+    }
+   ],
+   "granite_text": "— -Müller, Hyronimus, Magaziner, V Wildbachstrasse 55.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Meuch-Bareis, Karl, S., Schlosser, III Badenerstr. 296.",
+   "zeilen": [
+    {
+     "id": "l0014",
+     "text": "Meuch-Bareis, Karl, S., Schlosser, III Badenerstr. 296.",
+     "score": 0.9615
+    }
+   ],
+   "granite_text": "leuch-Bareis, Karl, S., Schlosser, III Badenerstr. 296.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— -Rohn, Rob., Kaufmann, II Splügenstrasse 12.",
+   "zeilen": [
+    {
+     "id": "l0015",
+     "text": "⚡— -Rohn, Rob., Kaufmann, II Splügenstrasse 12.",
+     "score": 0.9911
+    }
+   ],
+   "granite_text": "— - Rohn, Rob., Kaufmann, II Splügenstrasse 12.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— & Cie., Eugen, Baumaterialien, I Löwenstrasse 69.",
+   "zeilen": [
+    {
+     "id": "l0016",
+     "text": "— & Cie., Eugen, Baumaterialien, I Löwenstrasse 69.",
+     "score": 0.9702
+    }
+   ],
+   "granite_text": "— & Cie., Eugen, Baumaterialien, I Löwenstrasse 69.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Jeysi, Aug., Wagenwärter, III Josefstrasse 39.",
+   "zeilen": [
+    {
+     "id": "l0017",
+     "text": "Jeysi, Aug., Wagenwärter, III Josefstrasse 39.",
+     "score": 0.9667
+    }
+   ],
+   "granite_text": "Jeysi, Aug., Wagenwärter, III Josefstrasse 39.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡Jezler, Anna, geb. Oschwald, Part., II Bleicherweg 39.",
+   "zeilen": [
+    {
+     "id": "l0018",
+     "text": "⚡Jezler, Anna, geb. Oschwald, Part., II Bleicherweg 39.",
+     "score": 0.978
+    }
+   ],
+   "granite_text": "§Jezler, Anna, geb. Oschwald, Part., II Bleicherweg 39.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— -Müller, Jak. G., Standabnehmer G.W.Z., V Hoch- strasse 56.",
+   "zeilen": [
+    {
+     "id": "l0019",
+     "text": "— -Müller, Jak. G., Standabnehmer G.W.Z., V Hoch-",
+     "score": 0.9671
+    },
+    {
+     "id": "l0020",
+     "text": "strasse 56.",
+     "score": 0.9702
+    }
+   ],
+   "granite_text": "— - Müller, Jak. G., Standabnehmer G.W.Z., V Hochstrasse 56.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Schröder, Heinr. Paulus, Krankenpfleger, IV Stein- hausweg 1.",
+   "zeilen": [
+    {
+     "id": "l0021",
+     "text": "— Schröder, Heinr. Paulus, Krankenpfleger, IV Stein-",
+     "score": 0.9728
+    },
+    {
+     "id": "l0022",
+     "text": "hausweg 1.",
+     "score": 0.9997
+    }
+   ],
+   "granite_text": "— Schröder, Heinr. Paulus, Krankempfleger, IV Steinhausweg 1.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Igel, Anna, gesch. Hoffmann, IV Culmannstrasse 36.",
+   "zeilen": [
+    {
+     "id": "l0023",
+     "text": "Igel, Anna, gesch. Hoffmann, IV Culmannstrasse 36.",
+     "score": 0.9838
+    }
+   ],
+   "granite_text": "Igel, Anna, gesch. Hoffmann, IV Culmannstrasse 36.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Sophie, geb. Appenzeller, Part., IV Granitweg 2.",
+   "zeilen": [
+    {
+     "id": "l0024",
+     "text": "— Sophie, geb. Appenzeller, Part., IV Granitweg 2.",
+     "score": 0.9681
+    }
+   ],
+   "granite_text": "— Sophie, geb. Appenzeller, Part., IV Granitweg 2.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Igl, Otto, Schneider, V Bolleystrasse 43.",
+   "zeilen": [
+    {
+     "id": "l0025",
+     "text": "Igl, Otto, Schneider, V Bolleystrasse 43.",
+     "score": 0.9939
+    }
+   ],
+   "granite_text": "Igl, Otto. Schneider, V Bolleystrasse 43.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— -Rauch, Mich., Schneidermstr., V Bolleystrasse 43.",
+   "zeilen": [
+    {
+     "id": "l0026",
+     "text": "— -Rauch, Mich., Schneidermstr., V Bolleystrasse 43.",
+     "score": 0.9605
+    }
+   ],
+   "granite_text": "— - Rauch, Mich., Schneidermstr., V Bolleystrasse 43.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— -Scheurer, Mich., Schneidermstr., V Bolleystr. 41.",
+   "zeilen": [
+    {
+     "id": "l0027",
+     "text": "— -Scheurer, Mich., Schneidermstr., V Bolleystr. 41.",
+     "score": 0.9668
+    }
+   ],
+   "granite_text": "— - Scheurer, Mich., Schneidermstr., V Bolleystr. 41. Ihle, Adolf W., Buchdrucker, III Birmensdorferstrasse 303.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Ihle, Adolf W., Buchdrucker, III Birmensdorfer- strasse 303.",
+   "zeilen": [
+    {
+     "id": "l0028",
+     "text": "Ihle, Adolf W., Buchdrucker, III Birmensdorfer-",
+     "score": 0.991
+    },
+    {
+     "id": "l0029",
+     "text": "strasse 303.",
+     "score": 0.9831
+    }
+   ],
+   "granite_text": "— - Scheurer, Mich., Schneidermstr., V Bolleystr. 41. Ihle, Adolf W., Buchdrucker, III Birmensdorferstrasse 303.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Andr., Magaziner, III Gasometerstrasse 43.",
+   "zeilen": [
+    {
+     "id": "l0030",
+     "text": "— Andr., Magaziner, III Gasometerstrasse 43.",
+     "score": 0.9863
+    }
+   ],
+   "granite_text": "— Andr., Magaziner, III Gasometerstrasse 43.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Karl, Schreinermeister, V Neptunstrasse 61.",
+   "zeilen": [
+    {
+     "id": "l0031",
+     "text": "— Karl, Schreinermeister, V Neptunstrasse 61.",
+     "score": 0.9882
+    }
+   ],
+   "granite_text": "— Karl, Schreinermeister, V Neptunstrasse 61.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Ihler, Ed., Vorarbeiter, III Zurlindenstrasse 193.",
+   "zeilen": [
+    {
+     "id": "l0032",
+     "text": "Ihler, Ed., Vorarbeiter, III Zurlindenstrasse 193.",
+     "score": 0.9839
+    }
+   ],
+   "granite_text": "Ihler, Ed., Vorarbeiter, III Zurlindestrasse 193.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Ihmle-Spaar, Paul, Möbel- u. Tapezierergeschäft, Lo- gisgeberei, I Hirschengraben 78.",
+   "zeilen": [
+    {
+     "id": "l0033",
+     "text": "Ihmle-Spaar, Paul, Möbel- u. Tapezierergeschäft, Lo-",
+     "score": 0.9803
+    },
+    {
+     "id": "l0034",
+     "text": "gisgeberei, I Hirschengraben 78.",
+     "score": 0.9843
+    }
+   ],
+   "granite_text": "Ihmle-Spaar, Paul, Möbel- u. Tapezierergeschäft, Loisgeberei, I Hirschengraben 78.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Jindra-Springer, Wenzel, Schreiner, III Bremgartner- strasse 16.",
+   "zeilen": [
+    {
+     "id": "l0035",
+     "text": "Jindra-Springer, Wenzel, Schreiner, III Bremgartner-",
+     "score": 0.965
+    },
+    {
+     "id": "l0036",
+     "text": "strasse 16.",
+     "score": 0.9999
+    }
+   ],
+   "granite_text": "Jindra-Springer, Wenzel, Schreiner, III Brengartnerstrasse 16.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "JerowecLüde, Franz, Damenzuschneider, IV Schind- lerstrasse 11.",
+   "zeilen": [
+    {
+     "id": "l0037",
+     "text": "JerowecLüde, Franz, Damenzuschneider, IV Schind-",
+     "score": 0.9856
+    },
+    {
+     "id": "l0038",
+     "text": "lerstrasse 11.",
+     "score": 0.9636
+    }
+   ],
+   "granite_text": "Jerowec-Lüde, Franz, Damenzuschneider, IV Schindlerstrasse 11.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "d’livernois, Hubert, Part., V Krähbühlstrasse 11.",
+   "zeilen": [
+    {
+     "id": "l0039",
+     "text": "d’livernois, Hubert, Part., V Krähbühlstrasse 11.",
+     "score": 0.9552
+    }
+   ],
+   "granite_text": "d'livernois, Hubert, Part., V Krähbühlstrasse 11.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Jizba, Maria, geb. Rozumek, Part., I Kirchgasse 25.",
+   "zeilen": [
+    {
+     "id": "l0040",
+     "text": "Jizba, Maria, geb. Rozumek, Part., I Kirchgasse 25.",
+     "score": 0.9903
+    }
+   ],
+   "granite_text": "Jizba, Maria, geb. Rozumek, Part., I Kirchgasse 25.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Hg, Adolf, Commis, IV Lägernstrasse 16.",
+   "zeilen": [
+    {
+     "id": "l0041",
+     "text": "Hg, Adolf, Commis, IV Lägernstrasse 16.",
+     "score": 0.9799
+    }
+   ],
+   "granite_text": "Ilg, Adolf, Commis, IV Lägernstrasse 16.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Anna Franziska, Schneiderin, V Feldeggstr. 95.",
+   "zeilen": [
+    {
+     "id": "l0042",
+     "text": "— Anna Franziska, Schneiderin, V Feldeggstr. 95.",
+     "score": 0.9865
+    }
+   ],
+   "granite_text": "— Anna Franziska, Schneiderin, V Feldeggstr. 95.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— E. Gottl., Bautechniker V Feldeggstrasse 95.",
+   "zeilen": [
+    {
+     "id": "l0043",
+     "text": "— E. Gottl., Bautechniker V Feldeggstrasse 95.",
+     "score": 0.9767
+    }
+   ],
+   "granite_text": "— E. Gottl., Bautechniker V Feldeggstrasse 95.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Elisab., geb. Schmid. Wwe., Part., I Frankeng. 28.",
+   "zeilen": [
+    {
+     "id": "l0044",
+     "text": "— Elisab., geb. Schmid. Wwe., Part., I Frankeng. 28.",
+     "score": 0.9693
+    }
+   ],
+   "granite_text": "— Elisab., geb. Schmid, Wwe., Part., I Frankeng. 28.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Georg, Reisender, III Brinerstrasse 6.",
+   "zeilen": [
+    {
+     "id": "l0045",
+     "text": "— Georg, Reisender, III Brinerstrasse 6.",
+     "score": 0.9885
+    }
+   ],
+   "granite_text": "— Georg, Reisender, III Brinerstrasse 6.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Kasp. Adolf, Maschinentechniker, V Feldegg- strasse 95.",
+   "zeilen": [
+    {
+     "id": "l0046",
+     "text": "— Kasp. Adolf, Maschinentechniker, V Feldegg-",
+     "score": 0.9467
+    },
+    {
+     "id": "l0047",
+     "text": "strasse 95.",
+     "score": 0.9999
+    }
+   ],
+   "granite_text": "— Kasp. Adolf, Maschinentechniker, V Feldeggstrasse 95.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Max Viktor, Kaufmann, IV Weinbergstrasse 110.",
+   "zeilen": [
+    {
+     "id": "l0048",
+     "text": "— Max Viktor, Kaufmann, IV Weinbergstrasse 110.",
+     "score": 0.9673
+    }
+   ],
+   "granite_text": "— Max Viktor, Kaufmann, IV Weinbergstrasse 110.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Wilh., Sattler und Tapezierer, III Brauerstr. 87.",
+   "zeilen": [
+    {
+     "id": "l0049",
+     "text": "— Wilh., Sattler und Tapezierer, III Brauerstr. 87.",
+     "score": 0.9847
+    }
+   ],
+   "granite_text": "— Wilh., Sattler und Tapezierer, III Brauerstr. 87.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— -Diener, Theod. Rich., Bäckermeister, V Wild- bachstrasse 50.",
+   "zeilen": [
+    {
+     "id": "l0050",
+     "text": "— -Diener, Theod. Rich., Bäckermeister, V Wild-",
+     "score": 0.9618
+    },
+    {
+     "id": "l0051",
+     "text": "bachstrasse 50.",
+     "score": 0.9769
+    }
+   ],
+   "granite_text": "— - Diener, Theod. Rich., Bäckermeister, V Wildbachstrasse 50.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— -Gattiker, Alfr. Heinr., a. Staatsrat, V Forch- strasse 62.",
+   "zeilen": [
+    {
+     "id": "l0052",
+     "text": "— -Gattiker, Alfr. Heinr., a. Staatsrat, V Forch-",
+     "score": 0.9391
+    },
+    {
+     "id": "l0053",
+     "text": "strasse 62.",
+     "score": 0.9985
+    }
+   ],
+   "granite_text": "— - Gattiker, Alfr. Heinr., a. Staatsrat, V Forchstrasse 62.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— -Stämpfli, Otto, Kaufmann, II Seestrasse 489.",
+   "zeilen": [
+    {
+     "id": "l0054",
+     "text": "— -Stämpfli, Otto, Kaufmann, II Seestrasse 489.",
+     "score": 0.9609
+    }
+   ],
+   "granite_text": "— - Stämpfli, Otto, Kaufmann, II Seestrasse 489.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Illg-Dickgiesser, Karl Theod., Provisionsreisender, IV Nordstrasse 201.",
+   "zeilen": [
+    {
+     "id": "l0055",
+     "text": "Illg-Dickgiesser, Karl Theod., Provisionsreisender,",
+     "score": 0.9834
+    },
+    {
+     "id": "l0056",
+     "text": "IV Nordstrasse 201.",
+     "score": 0.9619
+    }
+   ],
+   "granite_text": "IIIg-Dickgiesser, Karl Theod., Provisionsreisender, IV Nordstrasse 201.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Ilert, Alb. Friedr., Schneidermeister, V Streuli- strasse 37.",
+   "zeilen": [
+    {
+     "id": "l0057",
+     "text": "Ilert, Alb. Friedr., Schneidermeister, V Streuli-",
+     "score": 0.9531
+    },
+    {
+     "id": "l0058",
+     "text": "strasse 37.",
+     "score": 0.9859
+    }
+   ],
+   "granite_text": "IIIert, Alb. Friedr., Schriftsetzer, III Manessestr. 130. strasse 37.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Karl Friedr., Schneidermstr., V Streulistrasse 37.",
+   "zeilen": [
+    {
+     "id": "l0059",
+     "text": "— Karl Friedr., Schneidermstr., V Streulistrasse 37.",
+     "score": 0.9686
+    }
+   ],
+   "granite_text": "— Karl Friedr., Schneidermstr., V Streulistrasse 37.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Gebrüder, Herrenkleider- Massschneiderei und Uniformen; V Klosbachstrasse 54.",
+   "zeilen": [
+    {
+     "id": "l0060",
+     "text": "⚡— Gebrüder, Herrenkleider- Massschneiderei und",
+     "score": 0.9691
+    },
+    {
+     "id": "l0061",
+     "text": "Uniformen; V Klosbachstrasse 54.",
+     "score": 0.9635
+    }
+   ],
+   "granite_text": "— Gebrüder, Herrenkleider - Massschneiderei und Uniformen; V Klosbachstrasse 54.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "Ili, Ed., Wagenführer St.St.B., V Neptunstrasse 2.",
+   "zeilen": [
+    {
+     "id": "l0062",
+     "text": "Ili, Ed., Wagenführer St.St.B., V Neptunstrasse 2.",
+     "score": 0.938
+    }
+   ],
+   "granite_text": "III, Ed., Wagenführer St.St.B., V Neptunstrasse 2.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Ernst Emil, Postbureaudiener, III Konradstr. 51.",
+   "zeilen": [
+    {
+     "id": "l0063",
+     "text": "— Ernst Emil, Postbureaudiener, III Konradstr. 51.",
+     "score": 0.9617
+    }
+   ],
+   "granite_text": "— Ernst Emil, Postbureaudiener, III Konradstr. 51.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedr. Heinr., Schriftsetzer, III Manessestr. 130.",
+   "zeilen": [
+    {
+     "id": "l0064",
+     "text": "— Friedr. Heinr., Schriftsetzer, III Manessestr. 130.",
+     "score": 0.9637
+    }
+   ],
+   "granite_text": "— Friedr. Heinr., Schriftsetzer, III Manessestr. 130.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— H., Schlosser, III Sihlfeldstrasse 89.",
+   "zeilen": [
+    {
+     "id": "l0065",
+     "text": "— H., Schlosser, III Sihlfeldstrasse 89.",
+     "score": 0.9764
+    }
+   ],
+   "granite_text": "— H., Schlosser, III Sihlfeldstrasse 89.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Heinr., Fabrikarbeiter, IV Zeunerstrasse 5.",
+   "zeilen": [
+    {
+     "id": "l0066",
+     "text": "— Heinr., Fabrikarbeiter, IV Zeunerstrasse 5.",
+     "score": 0.9843
+    }
+   ],
+   "granite_text": "— Heinr., Fabrikarbeiter, IV Zeunerstrasse 5.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Heiner., mech. Bauschlosserei, V Alderstrasse 22 (Seefeld).",
+   "zeilen": [
+    {
+     "id": "l0067",
+     "text": "⚡— Heiner., mech. Bauschlosserei, V Alderstrasse 22",
+     "score": 0.8482
+    },
+    {
+     "id": "l0068",
+     "text": "(Seefeld).",
+     "score": 0.9805
+    }
+   ],
+   "granite_text": "§— Heinr., mech. Bauschlosserei, V Alderstrasse 22 (Seefeld).",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  }
+ ]
+}

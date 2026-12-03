@@ -1,0 +1,119 @@
+# 1912_0280 (Weg K: Granite-Layout, Paddle-ft1-Text)
+
+Quelle: ZOP, IIIF `https://zop.zb.uzh.ch/publiciiif/iiif/2/994f39cc-e357-4a57-81ba-ebc53bcef837`
+
+108 Einträge, davon 0 markiert, 2 an der Einrückung repariert; 138 Zeilen; ⚡ 10×
+
+## Spalte 1
+
+- Jenni, Fridol., Kaufmann, I Auf der Mauer 21.
+- — Fridolin, Postcommis, I Waisenhausgasse 10.
+- — Fridolin, Stadtpolizist, II Waffenplatzstrasse 17.
+- — Fridol., Telegraphist, V Höschgasse 38.
+- — Friedr., Fahrknecht, III Brauerstrasse 51.
+- — Heinr. Arn., Zeichner, III Badenerstrasse 342.
+- — Heinr. Ferd., Commis, III Badenerstrasse 342.
+- — Ida, geb. Jenni, Part., V Klausstrasse 45.
+- ⚡— Ida, geb. Stapfer, Part., V Voltastrasse 26.
+- — Jak., Heizer S.B.B., III Feldstrasse 59.
+- — Jean Henri, Kondukteur, III Zwinglistrasse 27.
+- — Jean S., Commis, III Zeughausstrasse 43.
+- — Jos., Handlanger S.B.B., III Josefstrasse 16 a.
+- — Jost, Lehrer an der Gewerbeschule, I Gessner- allee 48.
+- — Karl, Musiker, I Gessnerallee 48.
+- — Leonhard, Konditor, I Rennweg 16.
+- — M. Magd., geb. Klein, Weissnäherin, III Zweier- strasse 25.
+- ⚡— Marg., gesch. Grauf, Hebamme, V Seefeldstr. 46.
+- — Pauline, geb.Rüde, Gemüsehändlerin, III Kochg. 22.
+- — Rudolf, Kaufmann, V Dolderstrasse 25.
+- — Rudolf Jak., Commis, V Feldeggstrasse 35.
+- — -Aeberli, Jak., Lokomotivführer, III Feldstr. 39.
+- ⚡— -Biedermann, Adolf, Thee u. Vegetabilien-Import u. Export, Gewürze, I Selnaustrasse 44 u. 46.
+- — -Binder, Rud., Spezerei- und Kolonialwaren, III Langstrasse 215, Wohnung: V Bergstrasse 161.
+- — -Dinner, Friedr, Kaufmann, II Stockerstrasse 8.
+- — -Hafner, Georg, Maurerpolier, IV Bolleystrasse 18.
+- — -Hobi, Friedr., Architekt. IV Röthelstrasse 37.
+- — -Lanz, Joh., Ingenieur, V Höschgasse 80.
+- — -Müller, Christian, Zimmermann, III Roland- strasse 22.
+- — -Schmidt, Felix Rud., Kellner, V Neptunstr. 80.
+- — -Schwarzentrub, Joh., Schreiner, III Gamper- strasse 11.
+- — -Sigg, Fr., Schreinerei, V Hofstrasse 38.
+- — -Wernli, Daniel, Part., I Oberdorfstrasse 32.
+- — -Widmer, Wwe., Part., V Kreuzplatz 2.
+- ⚡— & Co., Seidenstoffabr., I Bärengasse 13.
+- Jensen, Hermann, Uhren, Gold- und Silberwaren, II Bleicherweg 39.
+- — Jul., Atelier für Herrenschneiderei, I Bahnhof- strasse 19.
+- — Karl, Schreiner, III Birmensdorferstrasse 262.
+- — Thomas Peter, Malermeister, I Neumarkt 3.
+- ⚡— -Schwarz, Niels Julius, Schneidermeister, I Tiefen- höfe 12.
+- — -Thoma, Hans J., Mlaer, I Phönixweg 4.
+- Jenter, Wilh., Bäckerei und Conditorei, III Bertha- strasse 15.
+- Jentschmann, Beris, Schneider, III Zurlindenstr. 108.
+- Jentschmen-Israelowitz, Josek, Handelsmann, III Engelstrasse 62.
+- Jenzer-Staub, Alb., Hülfsmonteur, IV Culmannstr. 100.
+- Jequier, Louis, Kaufmann, II Gotthardstrasse 56.
+- Jerg, Kasp., Schustermeister, III Zwinglistrasse 39.
+- — -Weber, Herm., Maurer, III Dubsstrasse 31.
+- Jeriche-Brunner, Otto, Spezereigeschäft, V Gemeinde- strasse 48.
+- Jericke, Otto Gust. Wilh., Tischler, V Hofstrasse 25.
+- — -Roth, A. R. Herm., Goldschmied, IV Zeuner- strasse 9.
+- Jermann, Alois, Wirt, V Horneggstrasse 5.
+- — Elisab., geb. Wittwer, Wwe., Handelsfrau, III Sihlhallenstrasse 22.
+- — Franz Jos., Gärtner, IV Wasserwerkstrasse 16.
+- Jerovsek-Schmidt, Jos., Seiler, I Schlüsselgasse 20.
+
+## Spalte 2
+
+- Jersak, Carl, Commis, III Malzstrasse 5.
+- ⚡Jetter, Karl, Bäckermeister, I Leonhardstrasse 6.
+- — -Frech, Chr. Emil, III Zweierstrasse 129.
+- — -Perret-Jeanneret, Louis Jean, Inventarkontroll. am Polytechnikum, IV Rigistrasse 8.
+- Jetzer, Adelb., Bierdepothalter und Wirt, III Diener- strasse 9.
+- — Anna, Part., II Waffenplatzstrasse 70.
+- — Anna Karol., Part., III Morgartenstrasse 26.
+- — Gottl., Gärtner, II Mutschellenstrasse 4.
+- — Joh., Gipsermeister, III Fabrikstrasse 12.
+- — Xav., Schuhmacher, I Leuengasse 4.
+- — -Müller, Hyronimus, Magaziner, V Wildbach- strasse 55.
+- Meuch-Bareis, Karl, S., Schlosser, III Badenerstr. 296.
+- ⚡— -Rohn, Rob., Kaufmann, II Splügenstrasse 12.
+- — & Cie., Eugen, Baumaterialien, I Löwenstrasse 69.
+- Jeysi, Aug., Wagenwärter, III Josefstrasse 39.
+- ⚡Jezler, Anna, geb. Oschwald, Part., II Bleicherweg 39.
+- — -Müller, Jak. G., Standabnehmer G.W.Z., V Hoch- strasse 56.
+- — Schröder, Heinr. Paulus, Krankenpfleger, IV Stein- hausweg 1.
+- Igel, Anna, gesch. Hoffmann, IV Culmannstrasse 36.
+- — Sophie, geb. Appenzeller, Part., IV Granitweg 2.
+- Igl, Otto, Schneider, V Bolleystrasse 43.
+- — -Rauch, Mich., Schneidermstr., V Bolleystrasse 43.
+- — -Scheurer, Mich., Schneidermstr., V Bolleystr. 41.
+- Ihle, Adolf W., Buchdrucker, III Birmensdorfer- strasse 303.
+- — Andr., Magaziner, III Gasometerstrasse 43.
+- — Karl, Schreinermeister, V Neptunstrasse 61.
+- Ihler, Ed., Vorarbeiter, III Zurlindenstrasse 193.
+- Ihmle-Spaar, Paul, Möbel- u. Tapezierergeschäft, Lo- gisgeberei, I Hirschengraben 78.
+- Jindra-Springer, Wenzel, Schreiner, III Bremgartner- strasse 16.
+- JerowecLüde, Franz, Damenzuschneider, IV Schind- lerstrasse 11.
+- d’livernois, Hubert, Part., V Krähbühlstrasse 11.
+- Jizba, Maria, geb. Rozumek, Part., I Kirchgasse 25.
+- Hg, Adolf, Commis, IV Lägernstrasse 16.
+- — Anna Franziska, Schneiderin, V Feldeggstr. 95.
+- — E. Gottl., Bautechniker V Feldeggstrasse 95.
+- — Elisab., geb. Schmid. Wwe., Part., I Frankeng. 28.
+- — Georg, Reisender, III Brinerstrasse 6.
+- — Kasp. Adolf, Maschinentechniker, V Feldegg- strasse 95.
+- — Max Viktor, Kaufmann, IV Weinbergstrasse 110.
+- — Wilh., Sattler und Tapezierer, III Brauerstr. 87.
+- — -Diener, Theod. Rich., Bäckermeister, V Wild- bachstrasse 50.
+- — -Gattiker, Alfr. Heinr., a. Staatsrat, V Forch- strasse 62.
+- — -Stämpfli, Otto, Kaufmann, II Seestrasse 489.
+- Illg-Dickgiesser, Karl Theod., Provisionsreisender, IV Nordstrasse 201.
+- Ilert, Alb. Friedr., Schneidermeister, V Streuli- strasse 37.
+- — Karl Friedr., Schneidermstr., V Streulistrasse 37.
+- ⚡— Gebrüder, Herrenkleider- Massschneiderei und Uniformen; V Klosbachstrasse 54.
+- Ili, Ed., Wagenführer St.St.B., V Neptunstrasse 2.
+- — Ernst Emil, Postbureaudiener, III Konradstr. 51.
+- — Friedr. Heinr., Schriftsetzer, III Manessestr. 130.
+- — H., Schlosser, III Sihlfeldstrasse 89.
+- — Heinr., Fabrikarbeiter, IV Zeunerstrasse 5.
+- ⚡— Heiner., mech. Bauschlosserei, V Alderstrasse 22 (Seefeld).

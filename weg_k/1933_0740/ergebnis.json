@@ -1,0 +1,1870 @@
+{
+ "seite": "1933_0740",
+ "quelle": {
+  "seite": "1933_0740",
+  "zop_item": "18f74cd8-db3e-43e2-ac8b-abf88f2132b7",
+  "canvas": 739,
+  "iiif": "https://zop.zb.uzh.ch/publiciiif/iiif/2/0e0c133a-eb13-486c-80e6-e182808f6d4a",
+  "manifest": "https://zop.zb.uzh.ch/server/iiif/18f74cd8-db3e-43e2-ac8b-abf88f2132b7/manifest"
+ },
+ "spalten": [
+  [
+   160,
+   146,
+   1187,
+   3446
+  ],
+  [
+   1197,
+   146,
+   2225,
+   3453
+  ]
+ ],
+ "bloecke": [
+  {
+   "spalte": 1,
+   "typ": "heading",
+   "text": "Müller.",
+   "zeilen": [
+    {
+     "id": "l0000",
+     "text": "Müller.",
+     "score": 0.9966
+    }
+   ],
+   "granite_text": "Müller.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst (Stern), Pfändungsbeamter, 4 Zypressen- strasse 115.",
+   "zeilen": [
+    {
+     "id": "l0001",
+     "text": "— Ernst (Stern), Pfändungsbeamter, 4 Zypressen-",
+     "score": 0.9977
+    },
+    {
+     "id": "l0002",
+     "text": "strasse 115.",
+     "score": 0.9976
+    }
+   ],
+   "granite_text": "Ernst (Stern), Pfändungsbeamter, 4 Zypressen-strasse 115.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst (von Arb), Postgehilfe, ③ Badenerstr. 441.",
+   "zeilen": [
+    {
+     "id": "l0003",
+     "text": "— Ernst (von Arb), Postgehilfe, ③ Badenerstr. 441.",
+     "score": 0.9591
+    }
+   ],
+   "granite_text": "Ernst (von Arb), Postgehilfe, ③ Badenerstr. 441. \\equiv—Ernst, Prokurist, ⑥ Hofwiesenstr. 89.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "⚡— Ernst, Prokurist, ⑥ Hofwiesenstr. 89.",
+   "zeilen": [
+    {
+     "id": "l0004",
+     "text": "⚡— Ernst, Prokurist, ⑥ Hofwiesenstr. 89.",
+     "score": 0.971
+    }
+   ],
+   "granite_text": "Ernst (von Arb), Postgehilfe, ③ Badenerstr. 441. \\equiv—Ernst, Prokurist, ⑥ Hofwiesenstr. 89.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst H. (Kempf), Rangierarbeiter S.B.B., 3 Idastr. 28.",
+   "zeilen": [
+    {
+     "id": "l0005",
+     "text": "— Ernst H. (Kempf), Rangierarbeiter S.B.B., 3",
+     "score": 0.9934
+    },
+    {
+     "id": "l0006",
+     "text": "Idastr. 28.",
+     "score": 0.9996
+    }
+   ],
+   "granite_text": "Ernst H. (Kempf), Rangierarbeiter S.B.B., 3 Idastr. 28.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst, Rohrschlosser, ③ Zentralstr. 131.",
+   "zeilen": [
+    {
+     "id": "l0007",
+     "text": "— Ernst, Rohrschlosser, ③ Zentralstr. 131.",
+     "score": 0.9702
+    }
+   ],
+   "granite_text": "Ernst, Rohrschlosser, ③ Zentralstr. 131.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst (Maier), Sattler, ⑥ Culmannstr. 63.",
+   "zeilen": [
+    {
+     "id": "l0008",
+     "text": "— Ernst (Maier), Sattler, ⑥ Culmannstr. 63.",
+     "score": 0.965
+    }
+   ],
+   "granite_text": "Ernst (Maier), Sattler, ⑥ Culmannstr. 63.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst, Schmied, ⑦ Bergstr. 144.",
+   "zeilen": [
+    {
+     "id": "l0009",
+     "text": "— Ernst, Schmied, ⑦ Bergstr. 144.",
+     "score": 0.9823
+    }
+   ],
+   "granite_text": "Ernst, Schmied, ⑦ Bergstr. 144.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst (Stäheli), Schreiner, ④ Kochstr. 16.",
+   "zeilen": [
+    {
+     "id": "l0010",
+     "text": "— Ernst (Stäheli), Schreiner, ④ Kochstr. 16.",
+     "score": 0.9778
+    }
+   ],
+   "granite_text": "Ernst (Stäheli), Schreiner, ④ Kochstr. 16.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst, Schuhmacher, ③ Weststr. 172.",
+   "zeilen": [
+    {
+     "id": "l0011",
+     "text": "— Ernst, Schuhmacher, ③ Weststr. 172.",
+     "score": 0.9741
+    }
+   ],
+   "granite_text": "Ernst, Schuhmacher, ③ Weststr. 172.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst (Weidmann), Schuhmachermeister, ③ Eschwiesenstr. 33.",
+   "zeilen": [
+    {
+     "id": "l0012",
+     "text": "— Ernst (Weidmann), Schuhmachermeister, ③",
+     "score": 0.971
+    },
+    {
+     "id": "l0013",
+     "text": "Eschwiesenstr. 33.",
+     "score": 0.9994
+    }
+   ],
+   "granite_text": "Ernst (Weidmann), Schuhmachermeister, ③ Eschwiesenstr. 33.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "text",
+   "text": "⚡— Ernst A. (Bruppacher), Sekundarlehrer, 6 neue Beckenhofstr. 16.",
+   "zeilen": [
+    {
+     "id": "l0014",
+     "text": "⚡— Ernst A. (Bruppacher), Sekundarlehrer, 6 neue",
+     "score": 0.9815
+    },
+    {
+     "id": "l0015",
+     "text": "Beckenhofstr. 16.",
+     "score": 0.9939
+    }
+   ],
+   "granite_text": "\\equiv—Ernst A. (Bruppacher), Sekundarlehrer, 6 neue Beckenhofstr. 16.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst (Marty), Spengler, 4 Brauerstr. 15.",
+   "zeilen": [
+    {
+     "id": "l0016",
+     "text": "— Ernst (Marty), Spengler, 4 Brauerstr. 15.",
+     "score": 0.9884
+    }
+   ],
+   "granite_text": "Ernst (Marty), Spengler, 4 Brauerstr. 15.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "⚡— Ernst, kaufm. Vertreter, ⑥ Nelkenstr. 7.",
+   "zeilen": [
+    {
+     "id": "l0017",
+     "text": "⚡— Ernst, kaufm. Vertreter, ⑥ Nelkenstr. 7.",
+     "score": 0.9723
+    }
+   ],
+   "granite_text": "Ernst, kaufn. Vertreter, ⑥ Nelkenstr. 7.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst A. (Zima), Wagner, ⑦ Merkurstr. 25.",
+   "zeilen": [
+    {
+     "id": "l0018",
+     "text": "— Ernst A. (Zima), Wagner, ⑦ Merkurstr. 25.",
+     "score": 0.983
+    }
+   ],
+   "granite_text": "Ernst A. (Zima), Wagner, ⑦ Merkurstr. 25.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst E. (Brunner), Weichenwärter S.B.B., 5 Ackerstr. 3.",
+   "zeilen": [
+    {
+     "id": "l0019",
+     "text": "— Ernst E. (Brunner), Weichenwärter S.B.B., 5",
+     "score": 0.9913
+    },
+    {
+     "id": "l0020",
+     "text": "Ackerstr. 3.",
+     "score": 0.9997
+    }
+   ],
+   "granite_text": "Ernst E. (Bruunner), Weichenwärter S.B.B., 5 Ackerstr. 3.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst, Zimmermann, ③ Kehlhofstr. 15.",
+   "zeilen": [
+    {
+     "id": "l0021",
+     "text": "— Ernst, Zimmermann, ③ Kehlhofstr. 15.",
+     "score": 0.963
+    }
+   ],
+   "granite_text": "Ernst, Zimmermann, ③ Kehlhofstr. 15.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst (Stäheli), Zollaufseher, ③ Weststr. 196.",
+   "zeilen": [
+    {
+     "id": "l0022",
+     "text": "— Ernst (Stäheli), Zollaufseher, ③ Weststr. 196.",
+     "score": 0.966
+    }
+   ],
+   "granite_text": "Ernst (Stäheli). Zollaufseher, ③ Weststr. 196.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ernst (Graf), Zugführer S.B.B., ⑥ Rütschistr. 33.",
+   "zeilen": [
+    {
+     "id": "l0023",
+     "text": "— Ernst (Graf), Zugführer S.B.B., ⑥ Rütschistr. 33.",
+     "score": 0.9808
+    }
+   ],
+   "granite_text": "Ernst (Graf), Zugführer S.B.B., ⑥ Rütschistr. 33.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "⚡— Erwin H. (Bossert), Bücherrevisor, ⑥ Hotze- strasse 29.",
+   "zeilen": [
+    {
+     "id": "l0024",
+     "text": "⚡— Erwin H. (Bossert), Bücherrevisor, ⑥ Hotze-",
+     "score": 0.9798
+    },
+    {
+     "id": "l0025",
+     "text": "strasse 29.",
+     "score": 0.9998
+    }
+   ],
+   "granite_text": "Erwin H. (Bossert), Bücherrevisor, ⑥ Hotze-strasse 29.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Erwin O. (Baldauf), kaufm. Angestellter, 2 Waffenplatzstr. 52.",
+   "zeilen": [
+    {
+     "id": "l0026",
+     "text": "— Erwin O. (Baldauf), kaufm. Angestellter, 2",
+     "score": 0.9709
+    },
+    {
+     "id": "l0027",
+     "text": "Waffenplatzstr. 52.",
+     "score": 0.964
+    }
+   ],
+   "granite_text": "Erwin O. (Baldauf), kaufm. Angestellter, 2 Waffenplatzstr. 52.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Eugen L. (Spähn), Acquisiteur, ① Zähringer- strasse 33.",
+   "zeilen": [
+    {
+     "id": "l0028",
+     "text": "— Eugen L. (Spähn), Acquisiteur, ① Zähringer-",
+     "score": 0.9819
+    },
+    {
+     "id": "l0029",
+     "text": "strasse 33.",
+     "score": 0.9877
+    }
+   ],
+   "granite_text": "Eugen L. (Spähn), Acquisiteur, ① Zähringer-strasse 33.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Eugen (Bösch), Bauhandlanger, ④ Kernstr. 23.",
+   "zeilen": [
+    {
+     "id": "l0030",
+     "text": "— Eugen (Bösch), Bauhandlanger, ④ Kernstr. 23.",
+     "score": 0.9856
+    }
+   ],
+   "granite_text": "Eugen (Bösch), Bauhandlanger, ④ Kernstr. 23.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Eugen W. (Stehle), Chauffeur, 4 Schöneggstr. 34.",
+   "zeilen": [
+    {
+     "id": "l0031",
+     "text": "— Eugen W. (Stehle), Chauffeur, 4 Schöneggstr. 34.",
+     "score": 0.9809
+    }
+   ],
+   "granite_text": "Eugen W. (Stehle), Chauffeur, 4 Schöneggstr. 34.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Eugen E. (Eberle), Ingen., ⑥ Hochfarbstr. 10.",
+   "zeilen": [
+    {
+     "id": "l0032",
+     "text": "— Eugen E. (Eberle), Ingen., ⑥ Hochfarbstr. 10.",
+     "score": 0.9857
+    }
+   ],
+   "granite_text": "Eugen E. (Eberle), Ingen., ⑥ Hochfarbstr. 10.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Eugen J. (Nauer), Kanzleisekretär, 3 Birmens- dorferstrasse 271.",
+   "zeilen": [
+    {
+     "id": "l0033",
+     "text": "— Eugen J. (Nauer), Kanzleisekretär, 3 Birmens-",
+     "score": 0.9843
+    },
+    {
+     "id": "l0034",
+     "text": "dorferstrasse 271.",
+     "score": 0.9983
+    }
+   ],
+   "granite_text": "Eugen J. (Nauer), Kanzleisekretär, 3 Birmens-dorferstrasse 271.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "⚡— Eugen (Künzle), Maschineningenieur, 8 Zolli- kerstrasse 143.",
+   "zeilen": [
+    {
+     "id": "l0035",
+     "text": "⚡— Eugen (Künzle), Maschineningenieur, 8 Zolli-",
+     "score": 0.9843
+    },
+    {
+     "id": "l0036",
+     "text": "kerstrasse 143.",
+     "score": 0.9975
+    }
+   ],
+   "granite_text": "Eugen (Künzle), Maschineningenieur, 8 Zollikerstrasse 143.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Eugen, Schlosser, ④ Schöneggstr. 34.",
+   "zeilen": [
+    {
+     "id": "l0037",
+     "text": "— Eugen, Schlosser, ④ Schöneggstr. 34.",
+     "score": 0.9712
+    }
+   ],
+   "granite_text": "Eugen, Schlosser, ④ Schöneggstr. 34.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Eugenia (Hotz), Wwe., Part., 6 Bolleystr. 50.",
+   "zeilen": [
+    {
+     "id": "l0038",
+     "text": "— Eugenia (Hotz), Wwe., Part., 6 Bolleystr. 50.",
+     "score": 0.9838
+    }
+   ],
+   "granite_text": "Eugenia (Hotehle), Wwe., Part., 6 Bolleystr. 50.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "⚡— Eugenia (Nehracher), Wwe., 2 Seestr. 37.",
+   "zeilen": [
+    {
+     "id": "l0039",
+     "text": "⚡— Eugenia (Nehracher), Wwe., 2 Seestr. 37.",
+     "score": 0.975
+    }
+   ],
+   "granite_text": "Eugenia (Nehracher), Wwe., 2 Seestr. 37.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Eugenie (Berling), Wwe., Part., 3 Friedaustr. 11.",
+   "zeilen": [
+    {
+     "id": "l0040",
+     "text": "— Eugenie (Berling), Wwe., Part., 3 Friedaustr. 11.",
+     "score": 0.9854
+    }
+   ],
+   "granite_text": "Eugenie (Berling), Wwe., Part., 3 Friedanstr. 11.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Eva (gesch. Jung), ④ Müllerstr. 77.",
+   "zeilen": [
+    {
+     "id": "l0041",
+     "text": "— Eva (gesch. Jung), ④ Müllerstr. 77.",
+     "score": 0.9869
+    }
+   ],
+   "granite_text": "Eva (gesch. Jung), ④ Müllerstr. 77.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Fanny, Laborantin, ④ Zwinglistr. 15.",
+   "zeilen": [
+    {
+     "id": "l0042",
+     "text": "— Fanny, Laborantin, ④ Zwinglistr. 15.",
+     "score": 0.9718
+    }
+   ],
+   "granite_text": "Fanny, Laborantin, ④ Zwinglistr. 15.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Fanny (Boli), Wwe., 6 Scheuchzerstr. 135.",
+   "zeilen": [
+    {
+     "id": "l0043",
+     "text": "— Fanny (Boli), Wwe., 6 Scheuchzerstr. 135.",
+     "score": 0.9645
+    }
+   ],
+   "granite_text": "Fardinand, El.-Monteur, ⑥ Zanggerweg 7.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "⚡— Fanny (Beugger), Wwe., Geschäftsfrau, ⑧ Du- fourstrasse 73.",
+   "zeilen": [
+    {
+     "id": "l0044",
+     "text": "⚡— Fanny (Beugger), Wwe., Geschäftsfrau, ⑧ Du-",
+     "score": 0.9516
+    },
+    {
+     "id": "l0045",
+     "text": "fourstrasse 73.",
+     "score": 0.9996
+    }
+   ],
+   "granite_text": "Fanny (Boli), Wwe., 6 Scheuchzerstr. 135. \\equiv—Fanny (Beugger), Wwe., Geschäftsfrau, ⑧ Du-fourstrasse 73.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Fanny, Part., 5 Baumgasse 10.",
+   "zeilen": [
+    {
+     "id": "l0046",
+     "text": "— Fanny, Part., 5 Baumgasse 10.",
+     "score": 0.9817
+    }
+   ],
+   "granite_text": "Fanny, Part., 5 Baumgasse 10.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Fanny, Pensionsinhab., 1 Steinmühlegasse 2.",
+   "zeilen": [
+    {
+     "id": "l0047",
+     "text": "— Fanny, Pensionsinhab., 1 Steinmühlegasse 2.",
+     "score": 0.9821
+    }
+   ],
+   "granite_text": "Fanny, Ponsionsinhab., 1 Steinmühlegasse 2.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "⚡— Felix, Postbeamter, ⑧ Wildbachstr. 67.",
+   "zeilen": [
+    {
+     "id": "l0048",
+     "text": "⚡— Felix, Postbeamter, ⑧ Wildbachstr. 67.",
+     "score": 0.9775
+    }
+   ],
+   "granite_text": "Felix, Postbeamter, ⑧ Wildbachstr. 67.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ferdinand, El.-Monteur, ⑥ Zanggerweg 7.",
+   "zeilen": [
+    {
+     "id": "l0049",
+     "text": "— Ferdinand, El.-Monteur, ⑥ Zanggerweg 7.",
+     "score": 0.9869
+    }
+   ],
+   "granite_text": "Ferdinand, El.-Monteur, ⑥ Zanggerweg 7.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Ferdinand (Junghans), Mechaniker, 6 Zangger- weg 7.",
+   "zeilen": [
+    {
+     "id": "l0050",
+     "text": "— Ferdinand (Junghans), Mechaniker, 6 Zangger-",
+     "score": 0.9967
+    },
+    {
+     "id": "l0051",
+     "text": "weg 7.",
+     "score": 0.9624
+    }
+   ],
+   "granite_text": "Ferdinand (Junghans), Mechaniker, 6 Zangger-weg 7.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Fernand (Tenenberg), stud. phil., ③ Kalkbreite- strasse 138.",
+   "zeilen": [
+    {
+     "id": "l0052",
+     "text": "— Fernand (Tenenberg), stud. phil., ③ Kalkbreite-",
+     "score": 0.9935
+    },
+    {
+     "id": "l0053",
+     "text": "strasse 138.",
+     "score": 0.9767
+    }
+   ],
+   "granite_text": "Fernand (Tendenberg), stud. phil., ③ Kalkbreite-strasse 138.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Franz (Müller), kaufm. Angestellter, ⑥ Buch- eggstrasse 24.",
+   "zeilen": [
+    {
+     "id": "l0054",
+     "text": "— Franz (Müller), kaufm. Angestellter, ⑥ Buch-",
+     "score": 0.9774
+    },
+    {
+     "id": "l0055",
+     "text": "eggstrasse 24.",
+     "score": 0.9834
+    }
+   ],
+   "granite_text": "Franz (Müller), kaufm. Angestellter, ⑥ Buch-eggstrasse 24.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "⚡— Franz (Fähndrich), Chauffeur, ④ Hardstr. 5.",
+   "zeilen": [
+    {
+     "id": "l0056",
+     "text": "⚡— Franz (Fähndrich), Chauffeur, ④ Hardstr. 5.",
+     "score": 0.9741
+    }
+   ],
+   "granite_text": "Franz (Fähndrich), Chauffeur, ④ Hardstr. 5.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Franz X., Kaufmann, ⑧ Feldeggstr. 38.",
+   "zeilen": [
+    {
+     "id": "l0057",
+     "text": "— Franz X., Kaufmann, ⑧ Feldeggstr. 38.",
+     "score": 0.9874
+    }
+   ],
+   "granite_text": "Franz X., Kaufmann, ⑧ Feldegstr. 38.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "⚡— Franz A. (Larvor), Kaufmann, ⑥ Schaffhauser- strasse 57.",
+   "zeilen": [
+    {
+     "id": "l0058",
+     "text": "⚡— Franz A. (Larvor), Kaufmann, ⑥ Schaffhauser-",
+     "score": 0.9762
+    },
+    {
+     "id": "l0059",
+     "text": "strasse 57.",
+     "score": 0.9501
+    }
+   ],
+   "granite_text": "Franz A. (Larvor), Schmied, ⑥ Nordstr. 148. strasse 57. (Hagen), Vergolder, ③ Erlach-",
+   "quelle": "paddle-ft1",
+   "flags": [
+    "granite_fehlt"
+   ],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Franz (Sager), Kaufmann, 5 Josefstr. 35.",
+   "zeilen": [
+    {
+     "id": "l0060",
+     "text": "— Franz (Sager), Kaufmann, 5 Josefstr. 35.",
+     "score": 0.9781
+    }
+   ],
+   "granite_text": "Franz (Sager), Kaufmann, 5 Josefstr. 35.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Franz J. (Angst), Postfaktor, ⑥ Röschibach- strasse 59.",
+   "zeilen": [
+    {
+     "id": "l0061",
+     "text": "— Franz J. (Angst), Postfaktor, ⑥ Röschibach-",
+     "score": 0.9608
+    },
+    {
+     "id": "l0062",
+     "text": "strasse 59.",
+     "score": 0.9987
+    }
+   ],
+   "granite_text": "Franz J. (Angst), Postfaktor, ⑥ Röschbach-strasse 59.24.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Franz J. (Glettig), Postobergehilfe, 6 Rousseau- strasse 63.",
+   "zeilen": [
+    {
+     "id": "l0063",
+     "text": "— Franz J. (Glettig), Postobergehilfe, 6 Rousseau-",
+     "score": 0.9831
+    },
+    {
+     "id": "l0064",
+     "text": "strasse 63.",
+     "score": 0.9974
+    }
+   ],
+   "granite_text": "Franz J. (Glettig), Postobergehilfe, 6 Roussea-strasse 63.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Franz (Degginger), Schmied, ⑥ Nordstr. 148.",
+   "zeilen": [
+    {
+     "id": "l0065",
+     "text": "— Franz (Degginger), Schmied, ⑥ Nordstr. 148.",
+     "score": 0.9912
+    }
+   ],
+   "granite_text": "Franz A. (Larvor), Schmied, ⑥ Nordstr. 148.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 1,
+   "typ": "list_item",
+   "text": "— Franz P. P. (Hagen), Vergolder, ③ Erlach- strasse 44.",
+   "zeilen": [
+    {
+     "id": "l0066",
+     "text": "— Franz P. P. (Hagen), Vergolder, ③ Erlach-",
+     "score": 0.976
+    },
+    {
+     "id": "l0067",
+     "text": "strasse 44.",
+     "score": 0.9165
+    }
+   ],
+   "granite_text": "Franz P. P. (Hagen), Vergolder, ③ Erlach-strasse 44.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "heading",
+   "text": "Müller.",
+   "zeilen": [
+    {
+     "id": "l0000",
+     "text": "Müller.",
+     "score": 0.9632
+    }
+   ],
+   "granite_text": "Müller.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Franz (Meis), Vertreter, ② Beethovenstr. 3.",
+   "zeilen": [
+    {
+     "id": "l0001",
+     "text": "— Franz (Meis), Vertreter, ② Beethovenstr. 3.",
+     "score": 0.9728
+    }
+   ],
+   "granite_text": "— Franz (Meis), Vertreter, ② Beethovenstr. 3. — Franziska, Bureaulistin, ② Tödistr. 44.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Franziska, Bureaulistin, ② Tödistr. 44.",
+   "zeilen": [
+    {
+     "id": "l0002",
+     "text": "— Franziska, Bureaulistin, ② Tödistr. 44.",
+     "score": 0.9797
+    }
+   ],
+   "granite_text": "— Franz (Meis), Vertreter, ② Beethovenstr. 3. — Franziska, Bureaulistin, ② Tödistr. 44.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Franziska (Märkl), Wwe., Part., ⑥ Gladbach- strasse 34.",
+   "zeilen": [
+    {
+     "id": "l0003",
+     "text": "⚡— Franziska (Märkl), Wwe., Part., ⑥ Gladbach-",
+     "score": 0.9767
+    },
+    {
+     "id": "l0004",
+     "text": "strasse 34.",
+     "score": 0.9653
+    }
+   ],
+   "granite_text": "‡— Franziska (Märkl), Wwe., Part., ⑥ Gladbachstrasse 34.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Franziska (gesch. Bremser), Verkäuferin, 6 Bolleystr. 45.",
+   "zeilen": [
+    {
+     "id": "l0005",
+     "text": "⚡— Franziska (gesch. Bremser), Verkäuferin, 6",
+     "score": 0.979
+    },
+    {
+     "id": "l0006",
+     "text": "Bolleystr. 45.",
+     "score": 0.9942
+    }
+   ],
+   "granite_text": "‡— Franziska (gesch. Bremser), Verkäuferin, 6 Bolleystr. 45.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frédéric (Mader), Magaz., ④ Erismannstr. 51.",
+   "zeilen": [
+    {
+     "id": "l0007",
+     "text": "— Frédéric (Mader), Magaz., ④ Erismannstr. 51.",
+     "score": 0.9866
+    }
+   ],
+   "granite_text": "— Frédéric (Mader), Magaz., ④ Erismannstr. 51.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frida, Verkäuferin, 6 n. Beckenhofstr. 33.",
+   "zeilen": [
+    {
+     "id": "l0008",
+     "text": "— Frida, Verkäuferin, 6 n. Beckenhofstr. 33.",
+     "score": 0.99
+    }
+   ],
+   "granite_text": "— Frida, Verkäuferin, 6 n. Beckenhofstr. 33.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Fridolin (Strupler), Kaufmann, ② Tödistr. 46.",
+   "zeilen": [
+    {
+     "id": "l0009",
+     "text": "— Fridolin (Strupler), Kaufmann, ② Tödistr. 46.",
+     "score": 0.9689
+    }
+   ],
+   "granite_text": "— Fridolin (Strupler), Kaufmann, ② Tödistr. 46.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Fridolin L., Korrektor, ① Goethestr. 18.",
+   "zeilen": [
+    {
+     "id": "l0010",
+     "text": "— Fridolin L., Korrektor, ① Goethestr. 18.",
+     "score": 0.982
+    }
+   ],
+   "granite_text": "— Fridolin (Strupler), Kaufmann, ② Tödistr. 46.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Fridolin (Mittag), Reise-Vertreter, 1 Flösser- gasse 10.",
+   "zeilen": [
+    {
+     "id": "l0011",
+     "text": "— Fridolin (Mittag), Reise-Vertreter, 1 Flösser-",
+     "score": 0.974
+    },
+    {
+     "id": "l0012",
+     "text": "gasse 10.",
+     "score": 0.9995
+    }
+   ],
+   "granite_text": "— Fridolin L., Korrektor, ① Goethestr. 18.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda, Apothekerin, ⑦ Streulistr. 85.",
+   "zeilen": [
+    {
+     "id": "l0013",
+     "text": "— Frieda, Apothekerin, ⑦ Streulistr. 85.",
+     "score": 0.9835
+    }
+   ],
+   "granite_text": "— Fridolin (Mittag), Reise-Vertreter, 1 Flössergasse 10.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda (gesch. Bauert), ⑥ Rousseaustr. 46.",
+   "zeilen": [
+    {
+     "id": "l0014",
+     "text": "— Frieda (gesch. Bauert), ⑥ Rousseaustr. 46.",
+     "score": 0.9826
+    }
+   ],
+   "granite_text": "— Fridolin (Mittag), Reise-Vertreter, 1 Flössergasse 10.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda E. (gesch. Frauendiener), ⑥ Culmann- strasse 27.",
+   "zeilen": [
+    {
+     "id": "l0015",
+     "text": "— Frieda E. (gesch. Frauendiener), ⑥ Culmann-",
+     "score": 0.9878
+    },
+    {
+     "id": "l0016",
+     "text": "strasse 27.",
+     "score": 0.9922
+    }
+   ],
+   "granite_text": "— Frieda, Apothekerin, ⑦ Streulistr. 85.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda (gesch. Leuenberger), ⑥ Bachofnerstr. 12.",
+   "zeilen": [
+    {
+     "id": "l0017",
+     "text": "— Frieda (gesch. Leuenberger), ⑥ Bachofnerstr. 12.",
+     "score": 0.9567
+    }
+   ],
+   "granite_text": "— Frieda (gesch. Bauert), ⑥ Rousseaustr. 46.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda (Wettstein), Wirtin, ⑤ Luisenstr. 5.",
+   "zeilen": [
+    {
+     "id": "l0018",
+     "text": "— Frieda (Wettstein), Wirtin, ⑤ Luisenstr. 5.",
+     "score": 0.9788
+    }
+   ],
+   "granite_text": "— Frieda E. (gesch. Frauendiener), ⑥ Culmannstrasse 27.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda P. (Wolfer), 2 Renggerstr. 92.",
+   "zeilen": [
+    {
+     "id": "l0019",
+     "text": "— Frieda P. (Wolfer), 2 Renggerstr. 92.",
+     "score": 0.9436
+    }
+   ],
+   "granite_text": "— Frieda E. (gesch. Frauendiener), ⑥ Culmannstrasse 27.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda E. (Brunschweiler), Wwe., Abwärtin, 5 Langstr. 214.",
+   "zeilen": [
+    {
+     "id": "l0020",
+     "text": "— Frieda E. (Brunschweiler), Wwe., Abwärtin, 5",
+     "score": 0.9936
+    },
+    {
+     "id": "l0021",
+     "text": "Langstr. 214.",
+     "score": 0.9993
+    }
+   ],
+   "granite_text": "— Frieda (gesch. Leuenberger), ⑥ Bachofnerstr. 12.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda (Klauser), Wwe., 5 Gasometerstr. 35.",
+   "zeilen": [
+    {
+     "id": "l0022",
+     "text": "— Frieda (Klauser), Wwe., 5 Gasometerstr. 35.",
+     "score": 0.9676
+    }
+   ],
+   "granite_text": "— Frieda (Wettstein), Wirtin, ⑤ Luisenstr. 5.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda B., Bureauangest., ② Simmlersteig 6.",
+   "zeilen": [
+    {
+     "id": "l0023",
+     "text": "— Frieda B., Bureauangest., ② Simmlersteig 6.",
+     "score": 0.9659
+    }
+   ],
+   "granite_text": "— Frieda P. (Wolfer), 2 Renggerstr. 92.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda, Geschäftsinhaberin, 1 Rennweg 2.",
+   "zeilen": [
+    {
+     "id": "l0024",
+     "text": "— Frieda, Geschäftsinhaberin, 1 Rennweg 2.",
+     "score": 0.9954
+    }
+   ],
+   "granite_text": "— Frieda E. (Brunschweiler), Wwe., Abwärtin, 5 Langstr. 214.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda B., Glätterin, 1 Gerechtigkeitsgasse 11.",
+   "zeilen": [
+    {
+     "id": "l0025",
+     "text": "— Frieda B., Glätterin, 1 Gerechtigkeitsgasse 11.",
+     "score": 0.9918
+    }
+   ],
+   "granite_text": "— Frieda E. (Brunschweiler), Wwe., Abwärtin, 5 Langstr. 214.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda, Ladentochter, 1 Limmatquai 72.",
+   "zeilen": [
+    {
+     "id": "l0026",
+     "text": "— Frieda, Ladentochter, 1 Limmatquai 72.",
+     "score": 0.9699
+    }
+   ],
+   "granite_text": "— Frieda (Klauser), Wwe., 5 Gasometerstr. 35.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda, Ladentochter, ④ Erismannstr. 51.",
+   "zeilen": [
+    {
+     "id": "l0027",
+     "text": "— Frieda, Ladentochter, ④ Erismannstr. 51.",
+     "score": 0.988
+    }
+   ],
+   "granite_text": "— Frieda (Klauser), Wwe., 5 Gasometerstr. 35.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda (Mohl), Wwe., Schäftemacherin, 1 Ober- dorfstrasse 22.",
+   "zeilen": [
+    {
+     "id": "l0028",
+     "text": "— Frieda (Mohl), Wwe., Schäftemacherin, 1 Ober-",
+     "score": 0.9716
+    },
+    {
+     "id": "l0029",
+     "text": "dorfstrasse 22.",
+     "score": 0.9998
+    }
+   ],
+   "granite_text": "— Frieda B., Bureauangest., ② Simmlersteig 6.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda, Schirmnäherin, 4 Magazingasse 12.",
+   "zeilen": [
+    {
+     "id": "l0030",
+     "text": "— Frieda, Schirmnäherin, 4 Magazingasse 12.",
+     "score": 0.9913
+    }
+   ],
+   "granite_text": "— Frieda, Geschäftsinhaberin, 1 Rennweg 2.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda, Schneiderin, ⑥ a. Beckenhofstr. 54.",
+   "zeilen": [
+    {
+     "id": "l0031",
+     "text": "— Frieda, Schneiderin, ⑥ a. Beckenhofstr. 54.",
+     "score": 0.9937
+    }
+   ],
+   "granite_text": "— Frieda B., Glätterin, 1 Gerechtigkeitsgasse 11.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda (gesch. Stech), Stickerin, ④ Gartenhof- strasse 17.",
+   "zeilen": [
+    {
+     "id": "l0032",
+     "text": "— Frieda (gesch. Stech), Stickerin, ④ Gartenhof-",
+     "score": 0.9603
+    },
+    {
+     "id": "l0033",
+     "text": "strasse 17.",
+     "score": 0.9996
+    }
+   ],
+   "granite_text": "— Frieda, Ladentochter, 1 Limmatquai 72.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda J., Stickerin, 6 Lägernstr. 29.",
+   "zeilen": [
+    {
+     "id": "l0034",
+     "text": "— Frieda J., Stickerin, 6 Lägernstr. 29.",
+     "score": 0.973
+    }
+   ],
+   "granite_text": "— Frieda, Ladentochter, ④ Erismannstr. 51.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda E., Telegraphistin, 6 Laubiweg 10.",
+   "zeilen": [
+    {
+     "id": "l0035",
+     "text": "— Frieda E., Telegraphistin, 6 Laubiweg 10.",
+     "score": 0.9915
+    }
+   ],
+   "granite_text": "— Frieda (Mohl), Wwe., Schäftemacherin, 1 Oberdorfstrasse 22.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda, Verkäuferin, 3 Friedaustr 12.",
+   "zeilen": [
+    {
+     "id": "l0036",
+     "text": "— Frieda, Verkäuferin, 3 Friedaustr 12.",
+     "score": 0.9765
+    }
+   ],
+   "granite_text": "— Frieda, Schirnnäherin, 4 Magazingasse 12. — Frieda, Schneiderin, ⑥ a. Beckenhofstr. 54.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Frieda (Bärlin), Zeitungsverträgerin, ⑧ See- feldstrasse 54.",
+   "zeilen": [
+    {
+     "id": "l0037",
+     "text": "— Frieda (Bärlin), Zeitungsverträgerin, ⑧ See-",
+     "score": 0.9761
+    },
+    {
+     "id": "l0038",
+     "text": "feldstrasse 54.",
+     "score": 0.9666
+    }
+   ],
+   "granite_text": "— Frieda, Schirnnäherin, 4 Magazingasse 12. — Frieda, Schneiderin, ⑥ a. Beckenhofstr. 54.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friederike, Fabrikarb., ⑦ Hinterbergstr. 88.",
+   "zeilen": [
+    {
+     "id": "l0039",
+     "text": "— Friederike, Fabrikarb., ⑦ Hinterbergstr. 88.",
+     "score": 0.9959
+    }
+   ],
+   "granite_text": "— Frieda (gesch. Stech), Stickerin, ④ Gartenhofstrasse 17.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich (Brandenberger), Ausläufer, ③ Grün- mattstrasse 14.",
+   "zeilen": [
+    {
+     "id": "l0040",
+     "text": "— Friedrich (Brandenberger), Ausläufer, ③ Grün-",
+     "score": 0.9791
+    },
+    {
+     "id": "l0041",
+     "text": "mattstrasse 14.",
+     "score": 0.9905
+    }
+   ],
+   "granite_text": "— Frieda J., Stickerin, 6 Lägernstr. 29. — Frieda E., Telegraphistin, 6 Laubiweg 10.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich J. (Neininger), Bäckerei u. Kondi- torei, 3 Aemtlerstr. 86.",
+   "zeilen": [
+    {
+     "id": "l0042",
+     "text": "— Friedrich J. (Neininger), Bäckerei u. Kondi-",
+     "score": 0.9882
+    },
+    {
+     "id": "l0043",
+     "text": "torei, 3 Aemtlerstr. 86.",
+     "score": 0.986
+    }
+   ],
+   "granite_text": "— Frieda, Verkäuferin, 3 Friedaustr 12.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich, Bankangestellter, ② Rieterstr. 55.",
+   "zeilen": [
+    {
+     "id": "l0044",
+     "text": "— Friedrich, Bankangestellter, ② Rieterstr. 55.",
+     "score": 0.9883
+    }
+   ],
+   "granite_text": "— Frieda (Bärlin), Zeitungsverträgerin, ⑧ Sefeldstrasse 54.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich (Esslinger), Bankbuchhalter, 6 Schu- bertstrasse 16.",
+   "zeilen": [
+    {
+     "id": "l0045",
+     "text": "— Friedrich (Esslinger), Bankbuchhalter, 6 Schu-",
+     "score": 0.9768
+    },
+    {
+     "id": "l0046",
+     "text": "bertstrasse 16.",
+     "score": 0.9737
+    }
+   ],
+   "granite_text": "— Frieda (Bärlin), Zeitungsverträgerin, ⑧ Sefeldstrasse 54.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich (Anliker), Bauhandlanger, ③ Gertrud- strasse 20.",
+   "zeilen": [
+    {
+     "id": "l0047",
+     "text": "— Friedrich (Anliker), Bauhandlanger, ③ Gertrud-",
+     "score": 0.9888
+    },
+    {
+     "id": "l0048",
+     "text": "strasse 20.",
+     "score": 0.9999
+    }
+   ],
+   "granite_text": "— Friederike, Fabrikarb., ⑦ Hinterbergstr. 88. — Friedrich (Brandenberger), Ausläufer, ③ Grünmattstrasse 14.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich, Bauschlosser, 3 Zweierstr. 103.",
+   "zeilen": [
+    {
+     "id": "l0049",
+     "text": "— Friedrich, Bauschlosser, 3 Zweierstr. 103.",
+     "score": 0.9678
+    }
+   ],
+   "granite_text": "— Friedrich J. (Neininger), Bäckerei u. Konditorei, 3 Aemtlerstr. 86.",
+   "quelle": "paddle-ft1",
+   "flags": [
+    "granite_fehlt"
+   ],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich A., Bauschlosser, ⑤ Wassenwerkstr. 142.",
+   "zeilen": [
+    {
+     "id": "l0050",
+     "text": "— Friedrich A., Bauschlosser, ⑤ Wassenwerkstr.",
+     "score": 0.9456
+    },
+    {
+     "id": "l0051",
+     "text": "142.",
+     "score": 0.9999
+    }
+   ],
+   "granite_text": "— Friedrich, Bankangestellter, ② Rieterstr. 55. — Friedrich (Eslinger), Bankbuchhalter, 6 Schubertstrasse 16.",
+   "quelle": "paddle-ft1",
+   "flags": [
+    "granite_fehlt"
+   ],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich G., Bezirksrichter, 1 Kirchgasse 13.",
+   "zeilen": [
+    {
+     "id": "l0052",
+     "text": "— Friedrich G., Bezirksrichter, 1 Kirchgasse 13.",
+     "score": 0.9741
+    }
+   ],
+   "granite_text": "— Friedrich (Anliker), Bauhandlanger, ③ Gertrudstrasse 20.",
+   "quelle": "paddle-ft1",
+   "flags": [
+    "granite_fehlt"
+   ],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich, Buchhalter, 1 Leonhardstr. 14.",
+   "zeilen": [
+    {
+     "id": "l0053",
+     "text": "— Friedrich, Buchhalter, 1 Leonhardstr. 14.",
+     "score": 0.9789
+    }
+   ],
+   "granite_text": "— Friedrich (Anliker), Bauhandlanger, ③ Gertrudstrasse 20.",
+   "quelle": "paddle-ft1",
+   "flags": [
+    "granite_fehlt"
+   ],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich, Bureauangest., 2 Seestr. 19.",
+   "zeilen": [
+    {
+     "id": "l0054",
+     "text": "— Friedrich, Bureauangest., 2 Seestr. 19.",
+     "score": 0.986
+    }
+   ],
+   "granite_text": "— Friedrich J. (Neininger), Bäckerei u. Konditorei, 3 Aemtlerstr. 86.",
+   "quelle": "paddle-ft1",
+   "flags": [
+    "granite_fehlt"
+   ],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich (Bauer), Chauffeur u. Hauswart, ⑧ Seehofstr. 12.",
+   "zeilen": [
+    {
+     "id": "l0055",
+     "text": "— Friedrich (Bauer), Chauffeur u. Hauswart, ⑧",
+     "score": 0.9728
+    },
+    {
+     "id": "l0056",
+     "text": "Seehofstr. 12.",
+     "score": 0.9471
+    }
+   ],
+   "granite_text": "— Friedrich, Bankangestellter, ② Rieterstr. 55. — Friedrich (Eslinger), Bankbuchhalter, 6 Schubertstrasse 16.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Friedrich (Plach), Coiffeurmeister, 8 Falken- strasse 24.",
+   "zeilen": [
+    {
+     "id": "l0057",
+     "text": "⚡— Friedrich (Plach), Coiffeurmeister, 8 Falken-",
+     "score": 0.9832
+    },
+    {
+     "id": "l0058",
+     "text": "strasse 24.",
+     "score": 0.9993
+    }
+   ],
+   "granite_text": "— Friedrich (Anliker), Bauhandlanger, ③ Gertrudstrasse 20.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich (Hellfritsch), Commis, 5 Heinrich- strasse 260.",
+   "zeilen": [
+    {
+     "id": "l0059",
+     "text": "— Friedrich (Hellfritsch), Commis, 5 Heinrich-",
+     "score": 0.9856
+    },
+    {
+     "id": "l0060",
+     "text": "strasse 260.",
+     "score": 0.9998
+    }
+   ],
+   "granite_text": "— Friedrich (Bauer), Chauffeur u. Hauswart, ⑧ Seehofstr. 12.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": []
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich (Wagner), Commis, 7 Dolderstr. 44.",
+   "zeilen": [
+    {
+     "id": "l0061",
+     "text": "— Friedrich (Wagner), Commis, 7 Dolderstr. 44.",
+     "score": 0.9789
+    }
+   ],
+   "granite_text": "‡— Friedrich (Plach), Coiffeurmeister, 8 Falkenstrasse 24.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "⚡— Friedrich E. (Frank), Dek.-Maler, ④ Hohl- strasse 116.",
+   "zeilen": [
+    {
+     "id": "l0062",
+     "text": "⚡— Friedrich E. (Frank), Dek.-Maler, ④ Hohl-",
+     "score": 0.9605
+    },
+    {
+     "id": "l0063",
+     "text": "strasse 116.",
+     "score": 0.9998
+    }
+   ],
+   "granite_text": "‡— Friedrich (Plach), Coiffeurmeister, 8 Falkenstrasse 24.",
+   "quelle": "paddle-ft1",
+   "flags": [
+    "granite_fehlt"
+   ],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich J., Dekorateur, ① Stampfenbachstr. 7.",
+   "zeilen": [
+    {
+     "id": "l0064",
+     "text": "— Friedrich J., Dekorateur, ① Stampfenbachstr. 7.",
+     "score": 0.9855
+    }
+   ],
+   "granite_text": "— Friedrich (Hellfritsch), Commis, 5 Heinrichstrasse 260. — Friedrich (Wagner), Commis, 7 Dolderstr. 44. — Friedrich (Bauer), Chauffeur u. Hauswart, ⑧ Seehofstr. 12.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich (Hardmeier), Depotschlosser S.B.B., 5 Röntgenstr. 73.",
+   "zeilen": [
+    {
+     "id": "l0065",
+     "text": "— Friedrich (Hardmeier), Depotschlosser S.B.B.,",
+     "score": 0.9848
+    },
+    {
+     "id": "l0066",
+     "text": "5 Röntgenstr. 73.",
+     "score": 0.9982
+    }
+   ],
+   "granite_text": "— Friedrich (Hellfritsch), Commis, 5 Heinrichstrasse 260. — Friedrich (Wagner), Commis, 7 Dolderstr. 44. — Friedrich (Bauer), Chauffeur u. Hauswart, ⑧ Seehofstr. 12.",
+   "quelle": "paddle-ft1",
+   "flags": [],
+   "hinweise": [
+    "geteilt"
+   ]
+  },
+  {
+   "spalte": 2,
+   "typ": "text",
+   "text": "— Friedrich H. (Gloor), Einzüger, ⑥ Nordstr. 304.",
+   "zeilen": [
+    {
+     "id": "l0067",
+     "text": "— Friedrich H. (Gloor), Einzüger, ⑥ Nordstr. 304.",
+     "score": 0.969
+    }
+   ],
+   "granite_text": "— Friedrich J., Dekorateur, ① Stampfenbachstr. 7. strasse 24.",
+   "quelle": "paddle-ft1",
+   "flags": [
+    "granite_fehlt"
+   ],
+   "hinweise": []
+  }
+ ]
+}

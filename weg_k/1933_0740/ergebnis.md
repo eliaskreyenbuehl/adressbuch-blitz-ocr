@@ -1,0 +1,111 @@
+# 1933_0740 (Weg K: Granite-Layout, Paddle-ft1-Text)
+
+Quelle: ZOP, IIIF `https://zop.zb.uzh.ch/publiciiif/iiif/2/0e0c133a-eb13-486c-80e6-e182808f6d4a`
+
+100 Einträge, davon 8 markiert, 24 an der Einrückung repariert; 136 Zeilen; ⚡ 14×
+
+## Spalte 1
+
+- Müller.
+- — Ernst (Stern), Pfändungsbeamter, 4 Zypressen- strasse 115.
+- — Ernst (von Arb), Postgehilfe, ③ Badenerstr. 441.
+- ⚡— Ernst, Prokurist, ⑥ Hofwiesenstr. 89.
+- — Ernst H. (Kempf), Rangierarbeiter S.B.B., 3 Idastr. 28.
+- — Ernst, Rohrschlosser, ③ Zentralstr. 131.
+- — Ernst (Maier), Sattler, ⑥ Culmannstr. 63.
+- — Ernst, Schmied, ⑦ Bergstr. 144.
+- — Ernst (Stäheli), Schreiner, ④ Kochstr. 16.
+- — Ernst, Schuhmacher, ③ Weststr. 172.
+- — Ernst (Weidmann), Schuhmachermeister, ③ Eschwiesenstr. 33.
+- ⚡— Ernst A. (Bruppacher), Sekundarlehrer, 6 neue Beckenhofstr. 16.
+- — Ernst (Marty), Spengler, 4 Brauerstr. 15.
+- ⚡— Ernst, kaufm. Vertreter, ⑥ Nelkenstr. 7.
+- — Ernst A. (Zima), Wagner, ⑦ Merkurstr. 25.
+- — Ernst E. (Brunner), Weichenwärter S.B.B., 5 Ackerstr. 3.
+- — Ernst, Zimmermann, ③ Kehlhofstr. 15.
+- — Ernst (Stäheli), Zollaufseher, ③ Weststr. 196.
+- — Ernst (Graf), Zugführer S.B.B., ⑥ Rütschistr. 33.
+- ⚡— Erwin H. (Bossert), Bücherrevisor, ⑥ Hotze- strasse 29.
+- — Erwin O. (Baldauf), kaufm. Angestellter, 2 Waffenplatzstr. 52.
+- — Eugen L. (Spähn), Acquisiteur, ① Zähringer- strasse 33.
+- — Eugen (Bösch), Bauhandlanger, ④ Kernstr. 23.
+- — Eugen W. (Stehle), Chauffeur, 4 Schöneggstr. 34.
+- — Eugen E. (Eberle), Ingen., ⑥ Hochfarbstr. 10.
+- — Eugen J. (Nauer), Kanzleisekretär, 3 Birmens- dorferstrasse 271.
+- ⚡— Eugen (Künzle), Maschineningenieur, 8 Zolli- kerstrasse 143.
+- — Eugen, Schlosser, ④ Schöneggstr. 34.
+- — Eugenia (Hotz), Wwe., Part., 6 Bolleystr. 50.
+- ⚡— Eugenia (Nehracher), Wwe., 2 Seestr. 37.
+- — Eugenie (Berling), Wwe., Part., 3 Friedaustr. 11.
+- — Eva (gesch. Jung), ④ Müllerstr. 77.
+- — Fanny, Laborantin, ④ Zwinglistr. 15.
+- — Fanny (Boli), Wwe., 6 Scheuchzerstr. 135.
+- ⚡— Fanny (Beugger), Wwe., Geschäftsfrau, ⑧ Du- fourstrasse 73.
+- — Fanny, Part., 5 Baumgasse 10.
+- — Fanny, Pensionsinhab., 1 Steinmühlegasse 2.
+- ⚡— Felix, Postbeamter, ⑧ Wildbachstr. 67.
+- — Ferdinand, El.-Monteur, ⑥ Zanggerweg 7.
+- — Ferdinand (Junghans), Mechaniker, 6 Zangger- weg 7.
+- — Fernand (Tenenberg), stud. phil., ③ Kalkbreite- strasse 138.
+- — Franz (Müller), kaufm. Angestellter, ⑥ Buch- eggstrasse 24.
+- ⚡— Franz (Fähndrich), Chauffeur, ④ Hardstr. 5.
+- — Franz X., Kaufmann, ⑧ Feldeggstr. 38.
+- ⚠️ ⚡— Franz A. (Larvor), Kaufmann, ⑥ Schaffhauser- strasse 57.  *(granite_fehlt)*
+- — Franz (Sager), Kaufmann, 5 Josefstr. 35.
+- — Franz J. (Angst), Postfaktor, ⑥ Röschibach- strasse 59.
+- — Franz J. (Glettig), Postobergehilfe, 6 Rousseau- strasse 63.
+- — Franz (Degginger), Schmied, ⑥ Nordstr. 148.
+- — Franz P. P. (Hagen), Vergolder, ③ Erlach- strasse 44.
+
+## Spalte 2
+
+- Müller.
+- — Franz (Meis), Vertreter, ② Beethovenstr. 3.
+- — Franziska, Bureaulistin, ② Tödistr. 44.
+- ⚡— Franziska (Märkl), Wwe., Part., ⑥ Gladbach- strasse 34.
+- ⚡— Franziska (gesch. Bremser), Verkäuferin, 6 Bolleystr. 45.
+- — Frédéric (Mader), Magaz., ④ Erismannstr. 51.
+- — Frida, Verkäuferin, 6 n. Beckenhofstr. 33.
+- — Fridolin (Strupler), Kaufmann, ② Tödistr. 46.
+- — Fridolin L., Korrektor, ① Goethestr. 18.
+- — Fridolin (Mittag), Reise-Vertreter, 1 Flösser- gasse 10.
+- — Frieda, Apothekerin, ⑦ Streulistr. 85.
+- — Frieda (gesch. Bauert), ⑥ Rousseaustr. 46.
+- — Frieda E. (gesch. Frauendiener), ⑥ Culmann- strasse 27.
+- — Frieda (gesch. Leuenberger), ⑥ Bachofnerstr. 12.
+- — Frieda (Wettstein), Wirtin, ⑤ Luisenstr. 5.
+- — Frieda P. (Wolfer), 2 Renggerstr. 92.
+- — Frieda E. (Brunschweiler), Wwe., Abwärtin, 5 Langstr. 214.
+- — Frieda (Klauser), Wwe., 5 Gasometerstr. 35.
+- — Frieda B., Bureauangest., ② Simmlersteig 6.
+- — Frieda, Geschäftsinhaberin, 1 Rennweg 2.
+- — Frieda B., Glätterin, 1 Gerechtigkeitsgasse 11.
+- — Frieda, Ladentochter, 1 Limmatquai 72.
+- — Frieda, Ladentochter, ④ Erismannstr. 51.
+- — Frieda (Mohl), Wwe., Schäftemacherin, 1 Ober- dorfstrasse 22.
+- — Frieda, Schirmnäherin, 4 Magazingasse 12.
+- — Frieda, Schneiderin, ⑥ a. Beckenhofstr. 54.
+- — Frieda (gesch. Stech), Stickerin, ④ Gartenhof- strasse 17.
+- — Frieda J., Stickerin, 6 Lägernstr. 29.
+- — Frieda E., Telegraphistin, 6 Laubiweg 10.
+- — Frieda, Verkäuferin, 3 Friedaustr 12.
+- — Frieda (Bärlin), Zeitungsverträgerin, ⑧ See- feldstrasse 54.
+- — Friederike, Fabrikarb., ⑦ Hinterbergstr. 88.
+- — Friedrich (Brandenberger), Ausläufer, ③ Grün- mattstrasse 14.
+- — Friedrich J. (Neininger), Bäckerei u. Kondi- torei, 3 Aemtlerstr. 86.
+- — Friedrich, Bankangestellter, ② Rieterstr. 55.
+- — Friedrich (Esslinger), Bankbuchhalter, 6 Schu- bertstrasse 16.
+- — Friedrich (Anliker), Bauhandlanger, ③ Gertrud- strasse 20.
+- ⚠️ — Friedrich, Bauschlosser, 3 Zweierstr. 103.  *(granite_fehlt)*
+- ⚠️ — Friedrich A., Bauschlosser, ⑤ Wassenwerkstr. 142.  *(granite_fehlt)*
+- ⚠️ — Friedrich G., Bezirksrichter, 1 Kirchgasse 13.  *(granite_fehlt)*
+- ⚠️ — Friedrich, Buchhalter, 1 Leonhardstr. 14.  *(granite_fehlt)*
+- ⚠️ — Friedrich, Bureauangest., 2 Seestr. 19.  *(granite_fehlt)*
+- — Friedrich (Bauer), Chauffeur u. Hauswart, ⑧ Seehofstr. 12.
+- ⚡— Friedrich (Plach), Coiffeurmeister, 8 Falken- strasse 24.
+- — Friedrich (Hellfritsch), Commis, 5 Heinrich- strasse 260.
+- — Friedrich (Wagner), Commis, 7 Dolderstr. 44.
+- ⚠️ ⚡— Friedrich E. (Frank), Dek.-Maler, ④ Hohl- strasse 116.  *(granite_fehlt)*
+- — Friedrich J., Dekorateur, ① Stampfenbachstr. 7.
+- — Friedrich (Hardmeier), Depotschlosser S.B.B., 5 Röntgenstr. 73.
+- ⚠️ — Friedrich H. (Gloor), Einzüger, ⑥ Nordstr. 304.  *(granite_fehlt)*

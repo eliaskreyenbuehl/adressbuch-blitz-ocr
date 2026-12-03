@@ -1,0 +1,59 @@
+{
+ "kennung": "paddle-ft1",
+ "menge": "test",
+ "gesamt": {
+  "zeilen": 2329,
+  "cer": 0.0026,
+  "cer_ohne_symbole": 0.0024,
+  "zeilen_fehlerfrei": 0.927,
+  "blitz": {
+   "soll": 389,
+   "tp": 388,
+   "fp": 2,
+   "fn": 1,
+   "precision": 0.9949,
+   "recall": 0.9974,
+   "f1": 0.9961
+  },
+  "kreis": {
+   "soll": 649,
+   "tp": 647,
+   "fp": 0,
+   "fn": 2,
+   "precision": 1.0,
+   "recall": 0.9969,
+   "f1": 0.9985
+  }
+ },
+ "nur_geprueft": {
+  "zeilen": 82,
+  "cer": 0.0091,
+  "cer_ohne_symbole": 0.0082,
+  "zeilen_fehlerfrei": 0.8537,
+  "blitz": {
+   "soll": 44,
+   "tp": 43,
+   "fp": 0,
+   "fn": 1,
+   "precision": 1.0,
+   "recall": 0.9773,
+   "f1": 0.9885
+  },
+  "kreis": {
+   "soll": 25,
+   "tp": 24,
+   "fp": 0,
+   "fn": 1,
+   "precision": 1.0,
+   "recall": 0.96,
+   "f1": 0.9796
+  }
+ },
+ "verwechsler_blitz": [
+  [
+   "(nichts)",
+   1
+  ]
+ ],
+ "modell": "ft1"
+}
