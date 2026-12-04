@@ -3,9 +3,9 @@
  "menge": "test",
  "gesamt": {
   "zeilen": 2329,
-  "cer": 0.0026,
-  "cer_ohne_symbole": 0.0024,
-  "zeilen_fehlerfrei": 0.927,
+  "cer": 0.0025,
+  "cer_ohne_symbole": 0.0023,
+  "zeilen_fehlerfrei": 0.9287,
   "blitz": {
    "soll": 389,
    "tp": 388,
@@ -26,27 +26,27 @@
   }
  },
  "nur_geprueft": {
-  "zeilen": 82,
-  "cer": 0.0091,
-  "cer_ohne_symbole": 0.0082,
-  "zeilen_fehlerfrei": 0.8537,
+  "zeilen": 282,
+  "cer": 0.0045,
+  "cer_ohne_symbole": 0.0036,
+  "zeilen_fehlerfrei": 0.883,
   "blitz": {
-   "soll": 44,
-   "tp": 43,
+   "soll": 244,
+   "tp": 243,
    "fp": 0,
    "fn": 1,
    "precision": 1.0,
-   "recall": 0.9773,
-   "f1": 0.9885
+   "recall": 0.9959,
+   "f1": 0.9979
   },
   "kreis": {
-   "soll": 25,
-   "tp": 24,
+   "soll": 143,
+   "tp": 142,
    "fp": 0,
    "fn": 1,
    "precision": 1.0,
-   "recall": 0.96,
-   "f1": 0.9796
+   "recall": 0.993,
+   "f1": 0.9965
   }
  },
  "verwechsler_blitz": [

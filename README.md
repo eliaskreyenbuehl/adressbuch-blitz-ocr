@@ -8,8 +8,8 @@ Ein Side Project zum Adressbuch-Projekt des **ZB Lab** der Zentralbibliothek Zü
 
 *English summary: a fine-tuned `latin_PP-OCRv5_mobile_rec` text-line model for the Zurich city directories
 (1882–1957). It recognises the lightning symbol ⚡ (telephone subscriber) and circled district numbers directly, so
-a pipeline no longer needs a separate LLM call per line to find them. CER on held-out pages drops from 3.37 % to
-0.26 %; ⚡ precision 99.5 %, recall 99.7 %. Apache-2.0.*
+a pipeline no longer needs a separate LLM call per line to find them. CER on held-out pages drops from 3.36 % to
+0.25 %; ⚡ precision 99.5 %, recall 99.7 %. Apache-2.0.*
 
 ## Warum
 
@@ -23,8 +23,8 @@ Gemessen auf 36 zurückgehaltenen Spalten (18 Seiten, 2'329 Zeilen, 1882–1957)
 
 | Modell | CER | CER ohne Symbole | Zeilen fehlerfrei | ⚡ Precision | ⚡ Recall | ①–⑳ Recall |
 |---|---|---|---|---|---|---|
-| `latin_PP-OCRv5_mobile_rec` (Ausgang) | 3,37 % | 2,54 % | 45,0 % | – | 0 % | 65,2 % |
-| **dieses Modell** | **0,26 %** | **0,24 %** | **92,7 %** | **99,5 %** | **99,7 %** | **99,7 %** |
+| `latin_PP-OCRv5_mobile_rec` (Ausgang) | 3,36 % | 2,53 % | 45,0 % | – | 0 % | 65,2 % |
+| **dieses Modell** | **0,25 %** | **0,23 %** | **92,9 %** | **99,5 %** | **99,7 %** | **99,7 %** |
 
 Einzelheiten, Grenzen und Kosten: [BERICHT.md](BERICHT.md).
 

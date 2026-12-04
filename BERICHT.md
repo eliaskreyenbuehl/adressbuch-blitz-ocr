@@ -1,11 +1,11 @@
 # Bericht: Blitz-Zeichen in den Zürcher Adressbüchern mit PaddleOCR lesen
 
-*Stand 3. Dezember 2026.*
+*Stand 4. Dezember 2026.*
 
 ## Kurz
 
 - Das feinabgestimmte Modell liest ⚡ auf zurückgehaltenen Seiten mit **99,5 % Precision und 99,7 % Recall**. Die
-  Zeichenfehlerrate (CER) sinkt von 3,37 % auf **0,26 %**.
+  Zeichenfehlerrate (CER) sinkt von 3,36 % auf **0,25 %**.
 - Es ersetzt `latin_PP-OCRv5_mobile_rec` ohne Codeänderung: gleicher Modellname, `model_dir` auf
   `modell/latin_PP-OCRv5_mobile_rec_blitz` setzen.
 - Für 1882–1957 wird damit der Sprachmodell-Aufruf je Zeile überflüssig, der bisher nur die Symbole lieferte.
@@ -82,9 +82,9 @@ Fallstricke im Container:
 
 | Modell | CER | ohne Symbole | Zeilen fehlerfrei | ⚡ P / R | ①–⑳ P / R |
 |---|---|---|---|---|---|
-| Ausgangsmodell | 3,37 % | 2,54 % | 45,0 % | – / 0 % | 100 % / 65,2 % |
+| Ausgangsmodell | 3,36 % | 2,53 % | 45,0 % | – / 0 % | 100 % / 65,2 % |
 | kurzer Probelauf (4'000 Zeilen, 250 Schritte) | 1,28 % | 0,79 % | 66,7 % | – / 0 % | 100 % / 91,5 % |
-| **Endmodell** | **0,26 %** | **0,24 %** | **92,7 %** | **99,5 % / 99,7 %** | **100 % / 99,7 %** |
+| **Endmodell** | **0,25 %** | **0,23 %** | **92,9 %** | **99,5 % / 99,7 %** | **100 % / 99,7 %** |
 
 Nach Zeitabschnitt (CER, ohne Normalisierung):
 
@@ -96,9 +96,17 @@ Nach Zeitabschnitt (CER, ohne Normalisierung):
 Von 389 Blitzen im Test fehlt einer, zwei sind zu viel. Der kurze Probelauf zeigt: Neue Zeichen brauchen deutlich
 mehr Schritte als der übrige Text.
 
-**Vorbehalt:** Die Testzeilen sind zum grössten Teil automatisch abgeleitet, nicht alle von Hand geprüft. Auf den 82
-von Hand geprüften Testzeilen liegt die CER bei 0,91 % und der ⚡-Recall bei 97,7 % (44 Blitze). Das ist zu wenig
-für eine belastbare Zahl. Ein Teil der verbleibenden «Fehler» sind vermutlich Fehler der Ground Truth.
+**Vorbehalt:** Die Testzeilen sind zum grössten Teil automatisch abgeleitet. Von Hand geprüft sind 282 der 2'329
+Testzeilen, darunter eine Stichprobe von 200 Blitz-Zeilen. In dieser Stichprobe war bei 196 Zeilen der Text richtig,
+4 wurden korrigiert (2 %). Auf den 282 geprüften Zeilen:
+
+| Modell | CER | ohne Symbole | Zeilen fehlerfrei | ⚡ P / R | ①–⑳ P / R |
+|---|---|---|---|---|---|
+| Ausgangsmodell | 7,09 % | 4,47 % | 5,3 % | – / 0 % | 100 % / 52,4 % |
+| **Endmodell** | **0,45 %** | **0,36 %** | **88,3 %** | **100 % / 99,6 %** | **100 % / 99,3 %** |
+
+Die geprüften Zeilen sind schwerer als der Durchschnitt, weil sie vor allem Blitz-Zeilen sind (244 Blitze). Ein
+Teil der verbleibenden «Fehler» auf den ungeprüften Zeilen sind vermutlich Fehler der Ground Truth.
 
 ## Weg K: Granite-Layout und dieses Modell
 
@@ -164,5 +172,5 @@ Dazu kommen kleine Beträge für das Sprachmodell, das die Zeilenumbrüche setzt
 
 - **📞 / ✆ (1958–1974):** braucht Zeilen-Ground-Truth aus diesen Jahrgängen und einen weiteren Lauf (geschätzt etwa 1 USD).
 - **Zeiger ☞ ☜:** In den Daten gibt es nur 12 Belege. Das Modell kennt die Zeichen, verlässlich ist es dabei nicht.
-- **Testmenge:** Die Messung wird nach der vollständigen Handprüfung der Testzeilen wiederholt.
+- **Testmenge:** 2'047 Testzeilen sind noch nicht von Hand geprüft, 145 davon mit Blitz.
 - **Veröffentlichung des Trainingssets** mit Datenblatt folgt.
