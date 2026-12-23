@@ -192,6 +192,9 @@ Mobiltelefon geprüft, mit eingestreuten Kontrollen:
 - Doppelungen, um die Wiederholgenauigkeit zu messen: 28 von 29 gleich beantwortet;
 - Goldfallen mit absichtlich falschem Hörer: 26 von 30 beantworteten erkannt; alle verpassten Fallen waren
   «stimmt»-Antworten, also das bekannte Muster, einem Vorschlag zu folgen (Automation Bias).
+- Aufwand: netto rund 2 h 20 min in sieben Blöcken über 13 Stunden, gemessen an den Zeitstempeln der Antworten
+  (Pausen über 10 min nicht gezählt; mit 5 bzw. 20 min als Grenze 2 h 05 bzw. 2 h 45). Darin enthalten ist eine
+  zweite Runde mit 24 Korrekturvorschlägen (7 min). Im Median 11 s je Zeile.
 
 Darum wurden die Hörer-Entscheide zusätzlich mit zwei Sprachmodellen abgeglichen (GPT-6 Luna, Gemini 3.8 Flash).
 8 Widersprüche wurden am Bild entschieden. Zeilen mit Zuschnittfehlern (zwei gedruckte Zeilen in einem Bild, grosse
