@@ -1,0 +1,116 @@
+{
+ "kennung": "paddle",
+ "menge": "test",
+ "gesamt": {
+  "zeilen": 4083,
+  "cer": 0.0431,
+  "cer_ohne_symbole": 0.0297,
+  "zeilen_fehlerfrei": 0.3257,
+  "blitz": {
+   "soll": 389,
+   "tp": 0,
+   "fp": 0,
+   "fn": 389,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "hoerer": {
+   "soll": 695,
+   "tp": 0,
+   "fp": 0,
+   "fn": 695,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "kreis": {
+   "soll": 649,
+   "tp": 423,
+   "fp": 0,
+   "fn": 226,
+   "precision": 1.0,
+   "recall": 0.6518,
+   "f1": 0.7892
+  }
+ },
+ "nur_geprueft": {
+  "zeilen": 371,
+  "cer": 0.0759,
+  "cer_ohne_symbole": 0.0506,
+  "zeilen_fehlerfrei": 0.0674,
+  "blitz": {
+   "soll": 244,
+   "tp": 0,
+   "fp": 0,
+   "fn": 244,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "hoerer": {
+   "soll": 44,
+   "tp": 0,
+   "fp": 0,
+   "fn": 44,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "kreis": {
+   "soll": 143,
+   "tp": 75,
+   "fp": 0,
+   "fn": 68,
+   "precision": 1.0,
+   "recall": 0.5245,
+   "f1": 0.6881
+  }
+ },
+ "verwechsler_blitz": [
+  [
+   "(nichts)",
+   325
+  ],
+  [
+   "-",
+   42
+  ],
+  [
+   "M",
+   8
+  ],
+  [
+   "$",
+   4
+  ],
+  [
+   "¿",
+   2
+  ],
+  [
+   "3",
+   2
+  ],
+  [
+   "t",
+   1
+  ],
+  [
+   "∴",
+   1
+  ],
+  [
+   "2",
+   1
+  ],
+  [
+   ",",
+   1
+  ],
+  [
+   "i",
+   1
+  ]
+ ]
+}

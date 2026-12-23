@@ -1,6 +1,6 @@
 # Bericht: Blitz-Zeichen in den Zürcher Adressbüchern mit PaddleOCR lesen
 
-*Stand 4. Dezember 2026.*
+*Stand 4. Dezember 2026, Nachtrag Hörer 📞 vom 23. Dezember 2026 (unten).*
 
 ## Kurz
 
@@ -170,7 +170,56 @@ Dazu kommen kleine Beträge für das Sprachmodell, das die Zeilenumbrüche setzt
 
 ## Grenzen und nächste Schritte
 
-- **📞 / ✆ (1958–1974):** braucht Zeilen-Ground-Truth aus diesen Jahrgängen und einen weiteren Lauf (geschätzt etwa 1 USD).
-- **Zeiger ☞ ☜:** In den Daten gibt es nur 12 Belege. Das Modell kennt die Zeichen, verlässlich ist es dabei nicht.
+- **📞 / ✆ (1958–1974):** erledigt mit ft2, siehe Nachtrag.
+- **Zeiger ☞ ☜:** Im Training kommt praktisch keine Hand vor (die Ground Truth lässt sie meist weg, siehe Nachtrag).
+  Das Modell kennt die Zeichen, liest sie aber nicht; an Zeilen mit Hand kann der erste Buchstabe fehlen.
 - **Testmenge:** 2'047 Testzeilen sind noch nicht von Hand geprüft, 145 davon mit Blitz.
 - **Veröffentlichung des Trainingssets** mit Datenblatt folgt.
+
+## Nachtrag 23.12.2026: Hörer 📞 (ft2)
+
+Von 1958 bis 1972 markiert das Adressbuch den Telefonanschluss mit einem Hörer (in der Ground Truth ✆, in der Ausgabe
+📞 wie in der Pipeline des Projekts). Privateinträge tragen ihn meist allein am Zeilenende, ohne Nummer. Ab 1973 fehlt
+er bei Privaten. Das Modell ft2 (`modell/latin_PP-OCRv5_mobile_rec_blitz_hoerer`) lernt ihn zusätzlich.
+
+**Testanlage.** Bei ft1 lagen alle Testjahrgänge auch im Training, nur die Testseiten nicht. Für ft2 sind darum drei
+**ganze Jahrgänge** zurückgehalten: 1960, 1966 und 1972. Dazu kommen die bisherigen Testseiten 1882–1957, damit ft1 und
+ft2 direkt vergleichbar sind. Die Testmenge wurde vor dem Training festgelegt.
+
+**Ground Truth für den Hörer.** Zeilen aus 1958–1974 wie oben abgeleitet. Zusätzlich hat ein Mensch 497 Zeilen am
+Mobiltelefon geprüft, mit eingestreuten Kontrollen:
+- Zeilen mit Hörer-Vorschlag, eine Zufallsstichprobe und die Testjahrgänge;
+- Doppelungen, um die Wiederholgenauigkeit zu messen: 28 von 29 gleich beantwortet;
+- Goldfallen mit absichtlich falschem Hörer: 26 von 30 beantworteten erkannt; alle verpassten Fallen waren
+  «stimmt»-Antworten, also das bekannte Muster, einem Vorschlag zu folgen (Automation Bias).
+
+Darum wurden die Hörer-Entscheide zusätzlich mit zwei Sprachmodellen abgeglichen (GPT-6 Luna, Gemini 3.8 Flash).
+8 Widersprüche wurden am Bild entschieden. Zeilen mit Zuschnittfehlern (zwei gedruckte Zeilen in einem Bild, grosse
+Firmenschrift) fallen weg.
+
+**Training.** Wie ft1: Start vom Ausgangsmodell, Zeichensatz um 📞 erweitert, 10 Epochen, Batch 16, Lernrate 1e-4,
+bestes Modell aus Epoche 8. 25'917 Trainings- und 1'393 Validierungszeilen. Der Wiederholungsstrich am Zeilenanfang
+ist einheitlich «—» (in der Ground Truth teils «–»). NVIDIA L4 auf Hugging Face Jobs, 3 h 11 min, **2,55 USD**.
+
+**Ergebnis** (Kennzahlen in `auswertung/2026-12-23/`):
+
+| Modell | Seiten 1882–1957: CER | fehlerfrei | ⚡ P / R | Jahrgänge 1960/66/72: CER | fehlerfrei | 📞 P / R |
+|---|---|---|---|---|---|---|
+| Ausgangsmodell | 3,36 % | 45,0 % | – / 0 % | 5,70 % | 16,1 % | – / 0 % |
+| ft1 | 0,25 % | 92,9 % | 99,5 % / 99,7 % | 3,19 % | 40,8 % | – / 0 % |
+| **ft2** | 0,28 % | 92,0 % | 99,5 % / 99,7 % | **0,21 %** | **95,1 %** | **99,3 % / 99,7 %** |
+
+- Von 695 Hörern fehlen 2, 5 sind zu viel. Die 5 «zu viel» liegen alle in einer Spalte von 1972: Dort reicht der
+  Zeilenausschnitt in die Nachbarspalte, deren gedruckter Hörer mit im Bild ist. Das ist ein Fehler des Zuschnitts,
+  nicht des Modells. Einer der beiden fehlenden ist ein Ausschnitt über zwei Zeilen; echt übersehen ist 1 Hörer.
+- Auf den alten Seiten ist ft2 minimal schlechter als ft1 (0,28 % gegen 0,25 %), fast nur bei Leerzeichen
+  («Hottingerstr.36»). Der Blitz ist unverändert.
+- Ohne das neue Zeichen liest selbst ft1 die Jahrgänge 1960–1972 schlecht (fehlerfrei 41 %): Der Hörer steht an fast
+  jedem Privateintrag.
+
+**Grenzen.**
+- Von Hand geprüft sind in der Testmenge 371 Zeilen, der Rest ist automatisch abgeleitet.
+- Ab 1973 tragen nur Firmen mit Nummer einen Hörer; 1973 und 1974 sind im Training, aber nicht getrennt gemessen.
+- Zeigerhände ☞ ☜: Die Ground Truth lässt sie in den meisten Zeilen weg, obwohl sie gedruckt sind (13 von 14
+  geprüften Zeilen «Siehe Inserat» 1883–1919). Sie folgen mit eigener Ground Truth in einem nächsten Lauf.
+
